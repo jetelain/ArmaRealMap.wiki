@@ -13,5 +13,5 @@
 
 ### Get started
 
-- [Create and play on your first map](Arma3/FirstMap.md)
-- [Create a custom asset configuration](Arma3/AssetConfig.md)
+- [Create a map for Arma 3](Arma3/FirstMap.md)
+- [Create an asset configuration for Arma 3](Arma3/AssetConfig.md)
