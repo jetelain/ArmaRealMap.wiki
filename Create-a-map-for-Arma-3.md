@@ -1,3 +1,5 @@
+Please ensure that you have [installed all required tools](Install-required-tools-for-Arma-3) before starting.
+
 # 1. Create a map config
 
 To start, use the Create a Map Configuration from the home screen.
