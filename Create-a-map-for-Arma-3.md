@@ -66,3 +66,6 @@ Follow the OpenStreetMap guidelines : https://wiki.openstreetmap.org/wiki/Contri
 ## Contribute to GameRealisticMap
 
 The generation process may have issue, or might do more job for you. Feel free to report issues or to create pull-request.
+
+## Tune Arma 3 config
+
