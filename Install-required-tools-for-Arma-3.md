@@ -2,7 +2,9 @@
 
 Arma 3 is required to access models list and provide previews.
 
-The home screen includes a link to install Arma 3.
+<a href="steam://install/107410">Install with Steam</a>
+
+The home screen of includes a link to install Arma 3.
 
 # 2. Install Arma 3 Tools
 
