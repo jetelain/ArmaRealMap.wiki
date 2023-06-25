@@ -28,7 +28,7 @@ The project drive is a directory on your hard drive where some game data will be
 
 The straightforward way to create it, is to use the "Project Drive Management" included in Arma 3 Tools.
 
-In the Arma 3 tools main windows, select "Project Drive Management", then select "Mount the work drive (P)" and click "Run".
+Launch the Arma 3 Tools with Steam (or run `steam://tun/233800`), in the main window, click on "Project Drive Management", then select "Mount the work drive (P)" and click "Run".
 
 You may also, select "Extract Game Data", then click "Run". This optional step will required 40 GB of disk space, but will speedup a lot of operations.
 
