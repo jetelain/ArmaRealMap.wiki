@@ -57,9 +57,9 @@ To customize your map you will have to [create an asset configuration for Arma 3
 
 ## OpenStreetMap
 
-You may also fix issues in OpenStreetMap data, by editing on OpenStreetMap.org.
+You may also fix issues in OpenStreetMap data by editing on OpenStreetMap.org, or simply improve data by adding more details.
 
-WARNING: OpenStreetMap must remain the exact image of the reality, don't add fictional details to OpenStreetMap for your needs !
+WARNING: OpenStreetMap MUST remain the exact image of the reality, DO NOT ADD FICTIONAL or INVENTED details to OpenStreetMap for your needs !
 
 ## Contribute to GameRealisticMap
 
