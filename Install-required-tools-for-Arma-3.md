@@ -2,15 +2,13 @@
 
 Arma 3 is required to access models list and provide previews.
 
-<a href="steam://install/107410">Install with Steam</a>
-
-The home screen of includes a link to install Arma 3.
+The home screen of includes a link to install Arma 3, or run `steam://install/107410`.
 
 # 2. Install Arma 3 Tools
 
 Arma 3 tools are required to generate some game specific files. It's included with Arma 3 purchase on Steam, but it's a separate download.
 
-The home screen includes a link to install Arma 3 Tools.
+The home screen includes a link to install Arma 3 Tools, or run `steam://install/233800`.
 
 # 3. Install Mikero's Pbo Project (optional)
 
