@@ -55,11 +55,13 @@ You can then head to Eden Editor to see the result.
 
 To customize your map you will have to [create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3), and then select the configuration in your map settings (to replace `builtin:CentralEurope.grma3a)`.
 
-## OpenStreetMap
+## Contribute to OpenStreetMap
 
 You may also fix issues in OpenStreetMap data by editing on OpenStreetMap.org, or simply improve data by adding more details.
 
-WARNING: OpenStreetMap MUST remain the exact image of the reality, DO NOT ADD FICTIONAL or INVENTED details to OpenStreetMap for your needs !
+WARNING: OpenStreetMap MUST remain the exact image of the reality, DO NOT ADD FICTIONAL details to OpenStreetMap for your needs !
+
+Follow the OpenStreetMap guidelines : https://wiki.openstreetmap.org/wiki/How_to_contribute
 
 ## Contribute to GameRealisticMap
 
