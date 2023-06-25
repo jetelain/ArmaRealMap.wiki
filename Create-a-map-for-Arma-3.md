@@ -61,7 +61,7 @@ You may also fix issues in OpenStreetMap data by editing on OpenStreetMap.org, o
 
 WARNING: OpenStreetMap MUST remain the exact image of the reality, DO NOT ADD FICTIONAL details to OpenStreetMap for your needs !
 
-Follow the OpenStreetMap guidelines : https://wiki.openstreetmap.org/wiki/How_to_contribute
+Follow the OpenStreetMap guidelines : https://wiki.openstreetmap.org/wiki/Contribute_map_data
 
 ## Contribute to GameRealisticMap
 
