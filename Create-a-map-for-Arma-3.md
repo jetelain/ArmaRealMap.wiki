@@ -32,13 +32,20 @@ You can select an area from a corner. Press Ctrl key, then press mouse left butt
 
 A default asset configuration is selected when you create a map (CentralEurope), so you can directly generate a mod.
 
+Builtin asset configuration, CentralEurope (and Sahel) requires [Arma Realistic Map Assets V2
+](https://steamcommunity.com/sharedfiles/filedetails/?id=2982306133). Generation process will fail if you have not subscribed to this mod.
+
 You will probably prefer create an asset configuration more suitable to your map region, see [Create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3) for instructions.
 
 Use the button "Generate Mod for Arma 3" (Mikero's Pbo Project is required for this action), wait some minutes (or hours if you have picked a very large area). 
 
 When it's done, a window will popup. You can choose to open Arma 3 Launcher.
 
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/32e40bbf-9107-4d6a-a3e7-d4dd3ab2af21)
+
 In the launcher, in Mods, pick the configuration that have been generated.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/fd054845-4257-4891-a719-110afb2dff8d)
 
 You can then head to Eden Editor to see the result.
 
