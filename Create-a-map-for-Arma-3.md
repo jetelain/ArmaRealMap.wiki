@@ -49,5 +49,18 @@ In the launcher, in Mods, pick the configuration that have been generated.
 
 You can then head to Eden Editor to see the result.
 
+# 4. Improve result
 
+## Asset Configuration
 
+To customize your map you will have to [create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3), and then select the configuration in your map settings (to replace `builtin:CentralEurope.grma3a)`.
+
+## OpenStreetMap
+
+You may also fix issues in OpenStreetMap data, by editing on OpenStreetMap.org.
+
+WARNING: OpenStreetMap must remain the exact image of the reality, don't add fictional details to OpenStreetMap for your needs !
+
+## Contribute to GameRealisticMap
+
+The generation process may have issue, or might do more job for you. Feel free to report issues or to create pull-request.
