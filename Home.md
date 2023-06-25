@@ -1,6 +1,6 @@
 # General
 
-- [How it works](HowItWorks.md)
+- [How it works]()
 
 # Arma 3
 
@@ -11,5 +11,5 @@
 
 ## Get started
 
-- [Create a map for Arma 3](Arma3/FirstMap.md)
-- [Create an asset configuration for Arma 3](Arma3/AssetConfig.md)
+- [Create a map for Arma 3]()
+- [Create an asset configuration for Arma 3]()
