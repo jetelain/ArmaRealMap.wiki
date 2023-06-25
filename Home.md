@@ -11,5 +11,5 @@
 
 ## Get started
 
-- [Create a map for Arma 3]()
-- [Create an asset configuration for Arma 3]()
+- [Create a map for Arma 3](Create-a-map-for-Arma-3)
+- [Create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3)
