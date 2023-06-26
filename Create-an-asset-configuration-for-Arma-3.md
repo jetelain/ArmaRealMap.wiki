@@ -1,14 +1,45 @@
 # Introduction to asset configuration
 
-## 1. Asset Browser
+
+## 1. Create an empty asset configuration
+
+Create a fully functionnal asset configuration is hard (due to the Arma Confiuration part). We strongly recommand you to use the Quick Start, and start from a builtin configuration that you will edit to fit your needs.
+
+## 2. Explorer
+
+The explorer is a tool that allows you to see all the config pages of the opened files, and have a quick access to them.
+
+To open explorer, go in View menu, then click on Explorer.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/df25b20d-ea9a-4993-8c94-7a551ed2afbd)
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/9be1012b-3099-4aed-82f1-9e79683f08df)
+
+## 3. Asset Browser
+
+Open Asset Browser with button in Home screen, or from the Tool menu.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/3fc7c8a5-ab02-40a4-beda-95381af38e93) or ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/253bfc98-cc06-40f0-8a68-892f4e9566ee)
+
+The asset browser let you see all available objects that you can use within an asset configuration.
+
+To get started, you need to import objects. By default base game assets will be automaticly imported on first start. To import objects use the Import objects buttons, then select the appropriate set.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/3ca88f5f-6ecb-4dc6-8784-7a88e95f15c9)
+
+Common mods have shortcut. To add their content you will have to subscribe to them on Steam if it's not yet done (Steam will open if you ask a mod that have not been subscribed).
+
+Objects are automaticly typed, you can change type using the contextual menu on item with a right click. You can also remove objects that have no interrest for your maps.
+
+One you have found an object suitable for your need, you can drag-and-drop it to the explorer, or to the config page (using a side-by-side view).
+
+TODO: GIF Showing drag-and-drop to eplorer
+
+TODO: GIF Showing split view
+
+TODO: GIF Showing drag-and-drop in split view
 
 To use object from other mods, open application settings, in mods sections, check mods you need than click on Ok. Then go back to asset browser, click on Import assets, you will find if in Active mods.
-
-## 2. Create an empty asset configuration
-
-## 3. Explorer
-
-## 4. Quick start
 
 # Natural areas
 
@@ -16,7 +47,7 @@ Natural areas are filled with objects specified in the asset configuration. For 
 
 Each natural area have also a specific ground texture, which includes random small ground objets (clutter). See dedicated section for details.
 
-You can add mutiple variations for each type. For each area a variation will be randomly choosed.
+You can add mutiple variations for each type. For each area a variation will be randomly choosen.
 
 ## Filling algorithms
 
