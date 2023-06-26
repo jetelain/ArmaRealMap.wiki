@@ -1,11 +1,14 @@
 # Introduction to asset configuration
 
+## 1. Asset Browser
 
-## Asset Browser
+To use object from other mods, open application settings, in mods sections, check mods you need than click on Ok. Then go back to asset browser, click on Import assets, you will find if in Active mods.
 
-## Explorer
+## 2. Create an empty asset configuration
 
-## Other mods
+## 3. Explorer
+
+## 4. Quick start
 
 # Natural areas
 
