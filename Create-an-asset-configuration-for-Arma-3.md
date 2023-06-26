@@ -55,7 +55,27 @@ Each natural area have also a specific ground texture, which includes random sma
 
 You can add mutiple variations for each type. For each area a variation will be randomly choosen.
 
+## Density
+
+On each pane you can define density. Density is randomly choosen between two values for each area. If the two values are equal, the value is always the same.
+
+It's important to test configuration, to ensure that density is not too high. The preview module, at the end of each module is intend for that. The Generate Preview button will tell you if density is correct. It will apply the algorithm on a 200x200m area.
+
+Note: If density is too high, the generation process will be extremely slow, as system will try very hard to generate as many as possible objets positions but will likely fail to do so.
+
+## Object properties
+
+Each object used to fill an area has some properties :
+- Probability: probability of object to be choosen (within collection, or seed depending on algorithm)
+- Radius: it's used to compute distance between objects within area. Each object is associated to a circle with that radius, and no other object circle must overlat it.
+- Fit radius: it's used to ensure that object will fit in the area, to avoid overflow.
+- Max Z, Min Z: elevation offset to apply on object, value is random between the two limits (optional, Min Z must be lower than Max Z)
+- Max Scale, Min Scale: scale to apply on object, value is random between the two limits (optional, Min Scale must be lower than Max Scale) 
+
+Object heading is always random.
+
 ## Filling algorithms
+
 
 ### Pure random
 
