@@ -30,11 +30,11 @@ You can add mutiple variations for each type. For each area a variation will be 
 
 ## Scrubs
 
-| Area              | Algorithm   | Purpose                           |
-|-------------------|-------------|-----------------------------------|
-| Scrubs            | Seed based  | Bushes                            |
-| Scrubs Additional | Pure random | Rocks, dead bushes                |
-| Scrubs Radial     | Seed based  | Bushes near to avoid sharp limits |
+| Area              | Algorithm   | Purpose                                     |
+|-------------------|-------------|---------------------------------------------|
+| Scrubs            | Seed based  | Bushes                                      |
+| Scrubs Additional | Pure random | Rocks, dead bushes                          |
+| Scrubs Radial     | Seed based  | Bushes near main area to avoid sharp limits |
 
 ## Rock areas
 
