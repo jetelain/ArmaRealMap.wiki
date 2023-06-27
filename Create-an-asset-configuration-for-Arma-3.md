@@ -74,8 +74,17 @@ Each object used to fill an area has some properties :
 
 Object heading is always random.
 
-## Filling algorithms
+Recommandations :
+- reduce computed radius to a smaller value to allow objects overlap in a natural manner.
+- set fit radius to zero for narrow areas such as forest edge
+- set larger fit radius for large non square / non round objects (such as large rock objects)
 
+| Radius smaller than Fit radius |  Radius larger than Fit radius |
+|--------------------------------|--------------------------------|
+| ![RadiusSmallerThanFit](https://github.com/jetelain/ArmaRealMap/assets/33651126/aa68d02e-101c-4526-87d5-2a6a51a30337) | ![RadiusLargerThanFit](https://github.com/jetelain/ArmaRealMap/assets/33651126/5905afb4-7bab-4ed9-8449-84c12a182ed9) |
+| Keep objects away from boundary, but still allows objects to overlap | Allows object to overlap and overflow |
+
+## Filling algorithms
 
 ### Pure random
 
