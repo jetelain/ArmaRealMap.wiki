@@ -37,13 +37,13 @@ Common mods have shortcut. To add their content you will have to subscribe to th
 
 Objects are automaticly typed, you can change type using the contextual menu on item with a right click. You can also remove objects that have no interrest for your maps.
 
-One you have found an object suitable for your need, you can drag-and-drop it to the explorer, or to the config page (using a side-by-side view).
+One you have found an object suitable for your need, you can drag-and-drop it to the explorer.
 
-TODO: GIF Showing drag-and-drop to eplorer
+![drag-and-drop to the explorer](https://github.com/jetelain/ArmaRealMap/assets/33651126/c899ea54-e7ac-4cea-af73-b94067865aeb)
 
-TODO: GIF Showing split view
+or to the config page (using a side-by-side view)
 
-TODO: GIF Showing drag-and-drop in split view
+![N8ztHcqrku](https://github.com/jetelain/ArmaRealMap/assets/33651126/13d96d28-5332-489e-9ca8-c349d570f5c8)
 
 To use object from other mods, open application settings, in mods sections, check mods you need than click on Ok. Then go back to asset browser, click on Import assets, you will find if in Active mods.
 
