@@ -7,7 +7,7 @@ To create an asset configuration, you can use the "Create an Asset Configuration
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/58e8423f-13a3-4e1b-9e41-c0d8d3e83d46)
 
-Create a fully functionnal asset configuration is hard (due to the Arma Configuration part). We strongly recommand you to use the Quick Start, and start from a builtin configuration that you will edit to fit your needs.
+Create a fully functionnal asset configuration is hard (due to the Arma Configuration part). **We strongly recommand you to use the Quick Start**, and start from a builtin configuration that you will edit to fit your needs.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/5fd9485f-efdb-4af4-976a-ded55064e66a)
 
