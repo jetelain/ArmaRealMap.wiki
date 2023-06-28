@@ -16,7 +16,7 @@ L'écran d'accueil inclus un lien pour installer Arma 3 Tools, ou il est possibl
 
 # 3. Installer Mikero's Pbo Project (optionnel)
 
-Cette étape est optionnelle, ce outil permet à GameRealisticMap Studio de générer un mod prêt-à-l'emploi. Il est possible d'utiliser (manuellement) un autre outil pour binarizer et packager la carte.
+Cette étape est optionnelle, cet outil permet à GameRealisticMap Studio de générer un mod prêt-à-l'emploi. Il est possible d'utiliser (manuellement) un autre outil pour binarizer et packager la carte.
 
 Télécharger et installer les éléments suivants depuis le [site officiel de Mikero](https://mikero.bytex.digital/Downloads) :
 * DeOgg.1.04.7.95.Installer.exe
