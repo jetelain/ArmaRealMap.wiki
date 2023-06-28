@@ -8,6 +8,10 @@
 
 ## Mise en place
 
+<a href="https://apps.microsoft.com/store/detail/9MTJ3C92Q53C?launch=true&mode=mini">
+	<img src="https://get.microsoft.com/images/fr-FR%20dark.svg"/>
+</a>
+
 1. [Télécharger GameRealisticMap Studio depuis le Microsoft Store](https://www.microsoft.com/store/productId/9MTJ3C92Q53C)
 2. [Installer les outils requis pour Arma 3](Install-required-tools-for-Arma-3-FR)
 
