@@ -1,4 +1,4 @@
-[Home](English version)
+[English version](Home)
 
 # Général
 
