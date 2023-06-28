@@ -1,3 +1,5 @@
+[Version française](Home-FR)
+
 # General
 
 - [How it works](How-it-works)
