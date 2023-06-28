@@ -1,3 +1,5 @@
+[French version](Install-required-tools-for-Arma-3-FR)
+
 # 1. Install Arma 3
 
 Arma 3 is required to access models list and provide previews.
