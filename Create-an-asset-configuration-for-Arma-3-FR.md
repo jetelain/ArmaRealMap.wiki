@@ -1,0 +1,1 @@
+[English version](Create-an-asset-configuration-for-Arma-3)
