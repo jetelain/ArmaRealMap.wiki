@@ -32,7 +32,7 @@ Le "project drive" est un répertoire sur votre disque où certaines fichier du 
 
 Le moyen le plus directe de le mettre en place est d'utiliser le "Project Drive Management" inclus dans Arma 3 Tools.
 
-Lancer Arma 3 Tools avec Steam (ou exécuter la commande `steam://run/233800`), dans la fenêtre principale, cliquer sur "Project Drive Management", puis choisir "Mount the work drive (P)" et cliquer sur "Run".
+Lancer Arma 3 Tools avec Steam (lien disponible dans l'écran d'accueil, ou il est possible d'exécuter la commande `steam://run/233800`). Dans "Arma 3 Tools", dans la fenêtre principale, cliquer sur "Project Drive Management", puis choisir "Mount the work drive (P)" et cliquer sur "Run".
 
 Vous pouvez également sélectionner "Extract Game Data", puis cliquer sur "Run". Cette étape optionnelle va nécessiter 40 Go d'espace disque, mais rendra certaines opérations plus rapides.
 
