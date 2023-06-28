@@ -2,7 +2,7 @@
 
 # Créer une carte pour Arma 3
 
-Avant de commencer, il faut s'assurer vous d'avoir [installé tous les outils requis](Install-required-tools-for-Arma-3).
+Avant de commencer, il faut s'assurer vous d'avoir [installé tous les outils requis](Install-required-tools-for-Arma-3-FR).
 
 # 1. Créer une configuration de carte
 
