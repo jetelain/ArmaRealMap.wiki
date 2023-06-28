@@ -2,25 +2,25 @@
 
 # Créer une carte pour Arma 3
 
-Please ensure that you have [installed all required tools](Install-required-tools-for-Arma-3) before starting.
+Avant de commencer, il faut s'assurer vous d'avoir [installé tous les outils requis](Install-required-tools-for-Arma-3).
 
-# 1. Create a map config
+# 1. Créer une configuration de carte
 
-To start, use the Create a Map Configuration from the home screen.
+Pour commencer, utiliser le bouton "Créer une configuration de carte" depuis l'écran d'Accueil.
 
 ![CreateMapConfig](https://github.com/jetelain/ArmaRealMap/assets/33651126/166cd259-f0f5-4d46-ac66-a01c81786f11)
 
-The actions is also available in File menu, New, Arma 3 Map Config.
+Cette action est également depuis le menu Fichier (File), Nouveau (New), Configuration de carte Arma 3 Map.
 
-# 2. Select area with the map
+# 2. Selectioner la zone  à l'aide de la carte
 
-First zoom and move to the wanted area. Like most map tools : use mouse wheel to zoom to the wanted area, and mouse left button to move.
+En premier, zoomer et déplacer la carte vers la zone souhaitée. Comme la plupart des outils de cartographie : utiliser la molette de la souris pour zoomer, et le bouton gauche de la souris pour déplacer.
 
-Please note that:
-- Area must be square
-- Area size should not exceeed 84x84km
+Remarques:
+- La zone devra être être un carré
+- La zone ne devrait pas dépasser 84x84km
 
-## Option 1 : Select from center
+## Option 1 : Selectionner depuis le centre
 
 You can select an area from it's center. Press Alt key, then press mouse left button on the center, then while pressing mouse left button move the mouse to create a square around wanted area. When the square does the wanted size, release mouse button (it must remain within map).
 
