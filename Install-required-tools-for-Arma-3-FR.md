@@ -10,7 +10,7 @@ L'écran d'accueil inclus un lien pour installer Arma 3, ou il est possible d'ex
 
 # 2. Installer Arma 3 Tools
 
-Arma 3 tools est requis pour générer certains fichiers spécifiques au jeu. C'est inclus avec l'achat de Arma 3, mais c'est un téléchargement séparé.
+Arma 3 tools est requis pour générer certains fichiers spécifiques au jeu. Il inclus avec l'achat de Arma 3, mais c'est un téléchargement séparé.
 
 L'écran d'accueil inclus un lien pour installer Arma 3 Tools, ou il est possible d'exécuter la commande `steam://install/233800`.
 
@@ -28,14 +28,14 @@ Télécharger et installer les éléments suivants depuis le [site officiel de M
 
 # 4. Configurer le "Project Drive"
 
-The project drive is a directory on your hard drive where some game data will be copied, and is mapped to a virtual directory named "P:".
+Le "project drive" est un répertoire sur votre disque où certaines fichier du jeu vont être copiés. Il est est monté sous forme d'un disque nommé "P:".
 
-The straightforward way to create it, is to use the "Project Drive Management" included in Arma 3 Tools.
+Le moyen le plus directe de le mettre en place est d'utiliser le "Project Drive Management" inclus dans Arma 3 Tools.
 
-Launch the Arma 3 Tools with Steam (or run `steam://run/233800`), in the main window, click on "Project Drive Management", then select "Mount the work drive (P)" and click "Run".
+Lancer Arma 3 Tools avec Steam (ou exécuter la commande `steam://run/233800`), dans la fenêtre principale, cliquer sur "Project Drive Management", puis choisir "Mount the work drive (P)" et cliquer sur "Run".
 
-You may also, select "Extract Game Data", then click "Run". This optional step will required 40 GB of disk space, but will speedup a lot of operations.
+Vous pouvez également sélectionner "Extract Game Data", puis cliquer sur "Run". Cette étape optionnelle va nécessiter 40 Go d'espace disque, mais rendra certaines opérations plus rapides.
 
 # Alternative
 
-You may follow the alternative setup from [ArmaDocs Terrain](https://armadocs.gitlab.io/terrain/01starting/)
+Une procédure alternative est disponible sur [ArmaDocs Terrain](https://armadocs.gitlab.io/terrain/01starting/) (en anglais uniquement)
