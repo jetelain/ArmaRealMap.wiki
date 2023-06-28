@@ -4,21 +4,21 @@
 
 # 1. Installer Arma 3
 
-Arma 3 is required to access models list and provide previews.
+Arma 3 est requis pour avoir accès aux modèles 3D et leur aperçus.
 
-The home screen of includes a link to install Arma 3, or run `steam://install/107410`.
+L'écran d'accueil inclus un lien pour installer Arma 3, ou il est possible d'exécuter la commande `steam://install/107410`.
 
 # 2. Installer Arma 3 Tools
 
-Arma 3 tools are required to generate some game specific files. It's included with Arma 3 purchase on Steam, but it's a separate download.
+Arma 3 tools est requis pour générer certains fichiers spécifiques au jeu. C'est inclus avec l'achat de Arma 3, mais c'est un téléchargement séparé.
 
-The home screen includes a link to install Arma 3 Tools, or run `steam://install/233800`.
+L'écran d'accueil inclus un lien pour installer Arma 3 Tools, ou il est possible d'exécuter la commande `steam://install/233800`.
 
 # 3. Installer Mikero's Pbo Project (optionnel)
 
-This step is optional, it allows GameRealisticMap Studio to generate a read-to-use mod. You may use an other tool to binarize the world file and pack it.
+Cette étape est optionnelle, ce outil permet à GameRealisticMap Studio de générer un mod prêt-à-l'emploi. Il est possible d'utiliser (manuellement) un autre outil pour binarizer et packager la carte.
 
-Download and install the following tools from [Mikero's Official Website](https://mikero.bytex.digital/Downloads) :
+Télécharger et installer les éléments suivants depuis le [site officiel de Mikero](https://mikero.bytex.digital/Downloads) :
 * DeOgg.1.04.7.95.Installer.exe
 * DePbo.9.10.0.21.Installer.exe
 * DeRap.1.86.8.75.Installer.exe
