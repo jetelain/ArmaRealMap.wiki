@@ -12,64 +12,64 @@ Pour commencer, utiliser le bouton "Créer une configuration de carte" depuis l'
 
 Cette action est également depuis le menu Fichier (File), Nouveau (New), Configuration de carte Arma 3 Map.
 
-# 2. Selectioner la zone  à l'aide de la carte
+# 2. Sélectionner la zone  à l'aide de la carte
 
 En premier, zoomer et déplacer la carte vers la zone souhaitée. Comme la plupart des outils de cartographie : utiliser la molette de la souris pour zoomer, et le bouton gauche de la souris pour déplacer.
 
 Remarques:
-- La zone devra être être un carré
+- La zone devra être un carré
 - La zone ne devrait pas dépasser 84x84km
 
-## Option 1 : Selectionner depuis le centre
+## Option 1 : Sélectionner depuis le centre
 
-You can select an area from it's center. Press Alt key, then press mouse left button on the center, then while pressing mouse left button move the mouse to create a square around wanted area. When the square does the wanted size, release mouse button (it must remain within map).
+Vous pouvez sélectionner la zone depuis son centre. Appuyer sur la touche Alt, puis appuyer le bouton gauche de la souris au centre de la zone, puis en maintenant le bouton de la souris déplacer le curseur, une zone carré apparaitra. Lorsque le carré fait la taille souhaitée, relâcher le bouton de la souris (le curseur doit rester dans la carte).
 
 ![FromCenter](https://github.com/jetelain/ArmaRealMap/assets/33651126/e43e4173-00fc-464b-90f1-ea571549aabd)
 
-## Option 2 : Select from a corner
+## Option 2 : Sélectionner depuis un coin
 
-You can select an area from a corner. Press Ctrl key, then press mouse left button on on of the corcer, then while pressing mouse left button move the mouse to the opposite corner to create a square around wanted area. When the square does the wanted size, release mouse button (it must remain within map).
+Vous pouvez sélectionner la zone depuis deux coins. Appuyer sur la touche Ctrl, puis appuyer le bouton gauche de la souris sur un des coins, puis en maintenant le bouton de la souris déplacer le curseur jusqu'au coin opposé. Lorsque le carré fait la taille souhaitée, relâcher le bouton de la souris (le curseur doit rester dans la carte).
 
 ![FromCorner](https://github.com/jetelain/ArmaRealMap/assets/33651126/1957ba2b-5485-4fb1-b6f5-7cd566cf183b)
 
-# 3. Generate
+# 3. Générer
 
-A default asset configuration is selected when you create a map (CentralEurope), so you can directly generate a mod.
+Un style de carte est sélectionné par défaut à la création d'une configuration (CentralEurope), il est donc possible de générer directement un mod.
 
-Builtin asset configuration, CentralEurope (and Sahel) requires [Arma Realistic Map Assets V2
-](https://steamcommunity.com/sharedfiles/filedetails/?id=2982306133). Generation process will fail if you have not subscribed to this mod.
+Le style de carte embarqué, CentralEurope (et Sahel) nécessite le mod [Arma Realistic Map Assets V2
+](https://steamcommunity.com/sharedfiles/filedetails/?id=2982306133). Le processus de génération échouera si vous n'êtes pas abonné à ce mod. 
 
-You will probably prefer create an asset configuration more suitable to your map region, see [Create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3) for instructions.
+Vous souhaiterais probablement créer votre propre style de carte pour avoir un apparence plus adaptée à vos besoins, voir [Créer un style de carte pour Arma 3](Create-an-asset-configuration-for-Arma-3-FR) pour les instructions.
 
-Use the button "Generate Mod for Arma 3" (Mikero's Pbo Project is required for this action), wait some minutes (or hours if you have picked a very large area). 
+Utiliser le bouton "Générer un Mod pour Arma 3" (Mikero's Pbo Project sera requis pour cette action), attendre quelques minutes (ou heures si vous avez choisi une zone très grande). 
 
-When it's done, a window will popup. You can choose to open Arma 3 Launcher.
+Lorsque c'est terminé, une fenêtre s'affichera. Il est possible de démarrer le lanceur Arma 3.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/32e40bbf-9107-4d6a-a3e7-d4dd3ab2af21)
 
-In the launcher, in Mods, pick the configuration that have been generated.
+Dans le lanceur, dans la section Mods, choisir la configuration qui a été générée (son nom apparait dans la précédente fenêtre).
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/fd054845-4257-4891-a719-110afb2dff8d)
 
-You can then head to Eden Editor to see the result.
+Vous pouvez ensuite aller dans l'éditeur Eden pour voir le résultat.
 
-# 4. Improve result
+# 4. Améliorer le résultat
 
-## Asset Configuration
+## Style de carte
 
-To customize your map you will have to [create an asset configuration for Arma 3](Create-an-asset-configuration-for-Arma-3), and then select the configuration in your map settings (to replace `builtin:CentralEurope.grma3a)`.
+Pour personnaliser la carte il sera nécessaire de [Créer un style de carte pour Arma 3](Create-an-asset-configuration-for-Arma-3-FR), et de choisir le style en question dans la configuration de la carte (pour remplacer `builtin:CentralEurope.grma3a)`.
 
-## Contribute to OpenStreetMap
+## Contribuer à OpenStreetMap
 
-You may also fix issues in OpenStreetMap data by editing on OpenStreetMap.org, or simply improve data by adding more details.
+Vous pouvez aussi corriger des problèmes dans les données OpenStreetMap en éditant la carte sur OpenStreetMap.org, ou simplement améliorer les données en y ajoutant plus de détails..
 
-WARNING: OpenStreetMap MUST remain the exact image of the reality, DO NOT ADD FICTIONAL details to OpenStreetMap for your needs !
+ATTENTION: OpenStreetMap DOIT rester à l'image de la réalité, N'AJOUTEZ PAS DES détails inventés à OpenStreetMap pour vos besoins !
 
-Follow the OpenStreetMap guidelines : https://wiki.openstreetmap.org/wiki/Contribute_map_data
+Il faut respecter les règles et recommandation de OpenStreeMap : https://wiki.openstreetmap.org/wiki/Contribute_map_data
 
-## Contribute to GameRealisticMap
+## Contribuer à GameRealisticMap
 
-The generation process may have issue, or might do more job for you. Feel free to report issues or to create pull-request.
+Le processus de génération peut comporter des défauts, ou pourrait faire plus de choses pour vous. N'hésitez pas à signaler les problèmes, faire part de vos suggestions, ou de faire des pull-request.
 
-## Tune Arma 3 config
+## Ajuster la configuration Arma 3
 
