@@ -14,7 +14,7 @@ Arma 3 tools est requis pour générer certains fichiers spécifiques au jeu. Il
 
 L'écran d'accueil inclus un lien pour installer Arma 3 Tools, ou il est possible d'exécuter la commande `steam://install/233800`.
 
-# 3. Installer Mikero's Pbo Project (optionnel)
+# 3. Installer Pbo Project de Mikero (optionnel)
 
 Cette étape est optionnelle, cet outil permet à GameRealisticMap Studio de générer un mod prêt-à-l'emploi. Il est possible d'utiliser (manuellement) un autre outil pour binarizer et packager la carte.
 
