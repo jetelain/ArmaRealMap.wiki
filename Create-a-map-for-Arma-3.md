@@ -1,4 +1,4 @@
-[TEST](fr:Create-a-map-for-Arma-3)
+[Version française](Create-a-map-for-Arma-3-FR)
 
 Please ensure that you have [installed all required tools](Install-required-tools-for-Arma-3) before starting.
 
