@@ -1,3 +1,5 @@
+# How it works ?
+
 In order to generate a game map, we have to generate :
 - Terrain elevation model (terrain mesh)
 - Ground textures
