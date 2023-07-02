@@ -65,7 +65,7 @@ Vous pouvez aussi corriger des problèmes dans les données OpenStreetMap en éd
 
 ATTENTION: OpenStreetMap DOIT rester à l'image de la réalité, N'AJOUTEZ PAS DES détails inventés à OpenStreetMap pour vos besoins !
 
-Il faut respecter les règles et recommandation de OpenStreeMap : https://wiki.openstreetmap.org/wiki/Contribute_map_data
+Il faut respecter les règles et recommandation de OpenStreeMap : https://wiki.openstreetmap.org/wiki/FR:Contribuer_aux_donn%C3%A9es_cartographiques
 
 ## Contribuer à GameRealisticMap
 
