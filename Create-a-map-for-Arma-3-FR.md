@@ -73,3 +73,8 @@ Le processus de génération peut comporter des défauts, ou pourrait faire plus
 
 ## Ajuster la configuration Arma 3
 
+TODO / Donner des liens vers les documentations
+
+## Modifier avec l'éditeur Eden et intégrer à la carte
+
+TODO / Outil pas encore disponible
