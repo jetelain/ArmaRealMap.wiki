@@ -7,7 +7,7 @@ To create an asset configuration, you can use the "Create an Asset Configuration
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/58e8423f-13a3-4e1b-9e41-c0d8d3e83d46)
 
-Create a fully functionnal asset configuration is hard (due to the Arma Configuration part). **We strongly recommand you to use the Quick Start**, and start from a builtin configuration that you will edit to fit your needs.
+Create a fully functional asset configuration is hard (due to the Arma Configuration part). **We strongly recommend you to use the Quick Start**, and start from a builtin configuration that you will edit to fit your needs.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/5fd9485f-efdb-4af4-976a-ded55064e66a)
 
@@ -29,13 +29,13 @@ Open Asset Browser with button in Home screen, or from the Tool menu.
 
 The asset browser let you see all available objects that you can use within an asset configuration.
 
-To get started, you need to import objects. By default base game assets will be automaticly imported on first start. To import objects use the Import objects buttons, then select the appropriate set.
+To get started, you need to import objects. By default base game assets will be automatically imported on first start. To import objects use the Import objects buttons, then select the appropriate set.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/3ca88f5f-6ecb-4dc6-8784-7a88e95f15c9)
 
 Common mods have shortcut. To add their content you will have to subscribe to them on Steam if it's not yet done (Steam will open if you ask a mod that have not been subscribed).
 
-Objects are automaticly typed, you can change type using the contextual menu on item with a right click. You can also remove objects that have no interrest for your maps.
+Objects are automatically typed, you can change type using the contextual menu on item with a right click. You can also remove objects that have no interest for your maps.
 
 One you have found an object suitable for your need, you can drag-and-drop it to the explorer.
 
@@ -53,11 +53,11 @@ Natural areas are filled with objects specified in the asset configuration. For 
 
 Each natural area have also a specific ground texture, which includes random small ground objets (clutter). See dedicated section for details.
 
-You can add mutiple variations for each type. For each area a variation will be randomly choosen.
+You can add multiple variations for each type. For each area a variation will be randomly chosen.
 
 ## Density
 
-On each pane you can define density. Density is randomly choosen between two values for each area. If the two values are equal, the value is always the same.
+On each pane you can define density. Density is randomly chosen between two values for each area. If the two values are equal, the value is always the same.
 
 It's important to test configuration, to ensure that density is not too high. The preview module, at the end of each module is intend for that. The Generate Preview button will tell you if density is correct. It will apply the algorithm on a 200x200m area.
 
@@ -66,8 +66,8 @@ Note: If density is too high, the generation process will be extremely slow, as 
 ## Object properties
 
 Each object used to fill an area has some properties :
-- Probability: probability of object to be choosen (within collection, or seed depending on algorithm)
-- Radius: it's used to compute distance between objects within area. Each object is associated to a circle with that radius, and no other object circle must overlat it.
+- Probability: probability of object to be chosen (within collection, or seed depending on algorithm)
+- Radius: it's used to compute distance between objects within area. Each object is associated to a circle with that radius, and no other object circle must overlap it.
 - Fit radius: it's used to ensure that object will fit in the area, to avoid overflow.
 - Max Z, Min Z: elevation offset to apply on object, value is random between the two limits (optional, Min Z must be lower than Max Z)
 - Max Scale, Min Scale: scale to apply on object, value is random between the two limits (optional, Min Scale must be lower than Max Scale) 
@@ -88,8 +88,21 @@ Recommandations :
 
 ### Pure random
 
+This algorithm is great for artificial or mineral objects, or low density vegetation.
+
+It picks a random position within area, then picks a random object from the configuration, if the object fits within area and does not collide with existing objects, it's kept.
+
+This is done until enough objects have been placed.
+
 ### Seed based
 
+This algorithm is great for vegetation, it aims to mimic vegetation placement: next to a plant, you will have an high probability to find a plant of the same species.  
+
+First it generates "seeds" within the area at random positions.
+
+It picks a random position within area, then looks for "seeds" close to the position, and take a random one. Then it picks a random object from the seed configuration, if the object fits within area and does not collide with existing objects, it's kept.
+
+This is done until enough objects have been placed.
 
 ## Forest
 
@@ -99,6 +112,10 @@ Recommandations :
 | Forest Additional | Pure random | Dead trees, rocks, bushes, etc.         |
 | Forest Edge       | Seed based  | Bushes at edges of forest               |
 | Forest Radial     | Seed based  | Trees near forest to avoid sharp limits |
+
+Forest trees should have a smaller radius than object shape to allow overlap of trees, and to keep room for additional objects.
+
+Forest Edge objects should have a Fit Radius of 0, or a really small value, to reduce constraints on object position.
 
 ## Scrubs
 
@@ -110,7 +127,18 @@ Recommandations :
 
 ## Rock areas
 
-## Water ways
+| Area              | Algorithm   | Purpose                                     |
+|-------------------|-------------|---------------------------------------------|
+| Rocks             | Pure random | Large rock blocks                           |
+| Rocks Additional  | Pure random | Medium and small rocks, bushes to fill gaps |
+
+## Watercourse
+
+| Area                   | Algorithm   | Purpose                                     |
+|------------------------|-------------|---------------------------------------------|
+| Watercourse            | Seed based  | Water plants within river                   |
+| Watercourse Additional | Pure random | Erosion rocks within river                  |
+| Watercourse Radial     | Seed based  | Bushes and small trees close to rivers      |
 
 # Fences, Walls
 
