@@ -29,9 +29,11 @@ Télécharger et installer les éléments suivants depuis le [site officiel de M
 Lancer une première fois pboProject pour vérifier sa configuration.
 
 Cliquer sur "Setup..."
+
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c5926238-2b8c-40b7-a36f-f41e731dd5cc)
 
 Si les paramètres "-X: Exclude from PBO", "-B Exclusions", ou "-|+Z Exclusion" sont manquants, cliquer sur "Restore defaults" pour chaque zone concernée.
+
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/14dc0f95-7935-497e-8f86-2695e8a2b1ce)
 
 # 4. Configurer le "Project Drive"
