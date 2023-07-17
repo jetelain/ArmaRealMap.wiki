@@ -24,6 +24,16 @@ Download and install the following tools from [Mikero's Official Website](https:
 * pboProject.3.57.9.11.Installer.exe
 * Rapify.1.90.8.79.Installer.exe
 
+Launch a first time pboProject to check its configuration.
+
+Click on "Setup..."
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c5926238-2b8c-40b7-a36f-f41e731dd5cc)
+
+If settings "-X: Exclude from PBO", "-B Exclusions", ou "-|+Z Exclusion" are missing, click on "Restore defaults" on each affected setting.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/14dc0f95-7935-497e-8f86-2695e8a2b1ce)
+
 # 4. Setup "Project Drive"
 
 The project drive is a directory on your hard drive where some game data will be copied, and is mapped to a virtual directory named "P:".
