@@ -14,11 +14,7 @@ Arma 3 tools est requis pour générer certains fichiers spécifiques au jeu. Il
 
 L'écran d'accueil inclus un lien pour installer Arma 3 Tools, ou il est possible d'exécuter la commande `steam://install/233800`.
 
-# 3. Installer Pbo Project de Mikero (optionnel)
-
-Dans les précédentes version de GameRealisticMap, Mikero's Pbo Project était requis pour faire des mods prêts à l'emploi. Vous pouvez toujours l'utiliser  à la place de l'outil intégré. Voir les instructions sur cette page [Installer Pbo Project de Mikero](Mikero's-Pbo-Project-FR).
-
-# 4. Configurer le "Project Drive"
+# 3. Configurer le "Project Drive"
 
 Le "project drive" est un répertoire sur votre disque où certaines fichier du jeu vont être copiés. Il est est monté sous forme d'un disque nommé "P:".
 
@@ -27,6 +23,10 @@ Le moyen le plus directe de le mettre en place est d'utiliser le "Project Drive 
 Lancer Arma 3 Tools avec Steam (lien disponible dans l'écran d'accueil, ou il est possible d'exécuter la commande `steam://run/233800`). Dans "Arma 3 Tools", dans la fenêtre principale, cliquer sur "Project Drive Management", puis choisir "Mount the work drive (P)" et cliquer sur "Run".
 
 Vous pouvez également sélectionner "Extract Game Data", puis cliquer sur "Run". Cette étape optionnelle va nécessiter 40 Go d'espace disque, mais rendra certaines opérations plus rapides.
+
+# 4. Installer Pbo Project de Mikero (optionnel)
+
+Dans les précédentes version de GameRealisticMap, Mikero's Pbo Project était requis pour faire des mods prêts à l'emploi. Vous pouvez toujours l'utiliser  à la place de l'outil intégré. Voir les instructions sur cette page [Installer Pbo Project de Mikero](Mikero's-Pbo-Project-FR).
 
 # Alternative
 
