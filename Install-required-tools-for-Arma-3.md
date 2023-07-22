@@ -14,25 +14,7 @@ The home screen includes a link to install Arma 3 Tools, or run `steam://install
 
 # 3. Install Mikero's Pbo Project (optional)
 
-This step is optional, it allows GameRealisticMap Studio to generate a read-to-use mod. You may use an other tool to binarize the world file and pack it.
-
-Download and install the following tools from [Mikero's Official Website](https://mikero.bytex.digital/Downloads) :
-* DeOgg.1.04.7.95.Installer.exe
-* DePbo.9.10.0.21.Installer.exe
-* DeRap.1.86.8.75.Installer.exe
-* MakePbo.2.15.8.85.Installer.exe
-* pboProject.3.57.9.11.Installer.exe
-* Rapify.1.90.8.79.Installer.exe
-
-Launch a first time pboProject to check its configuration.
-
-Click on "Setup..."
-
-![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c5926238-2b8c-40b7-a36f-f41e731dd5cc)
-
-If settings "-X: Exclude from PBO", "-B Exclusions", ou "-|+Z Exclusion" are missing, click on "Restore defaults" on each affected setting.
-
-![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/14dc0f95-7935-497e-8f86-2695e8a2b1ce)
+In previous versions of GameRealisticMap, Mikero's Pbo Project was required to build a read-to-use mod. You can still use it instead of builtin PBO generation tool. See instructions on this page [Install Mikero's Pbo Project](Mikero's-Pbo-Project).
 
 # 4. Setup "Project Drive"
 
