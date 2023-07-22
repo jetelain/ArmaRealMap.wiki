@@ -1,6 +1,6 @@
 # Install Mikero's Pbo Project (optional)
 
-This step is optional, it can work as an alternative to integrated mod generator. It might be required if you intend to use custom files in he mod alongside GameRealisticMap generated files.
+This step is optional, it can work as an alternative to the integrated mod/pbo generator. It might be required if you intend to use custom files in he mod alongside GameRealisticMap generated files.
 
 Download and install the following tools from [Mikero's Official Website](https://mikero.bytex.digital/Downloads) :
 * DeOgg.1.04.7.95.Installer.exe
@@ -19,3 +19,5 @@ Click on "Setup..."
 If settings "-X: Exclude from PBO", "-B Exclusions", ou "-|+Z Exclusion" are missing, click on "Restore defaults" on each affected setting.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/14dc0f95-7935-497e-8f86-2695e8a2b1ce)
+
+Once the tool is installed, in GameRealisticMap Studio, go to "Tools", then "Options", "Arma 3" and then "General". Check the option to use pboProject and validate.
