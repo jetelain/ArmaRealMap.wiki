@@ -3,6 +3,7 @@
 # General
 
 - [How it works](How-it-works) ?
+- [Support : Need help? Found a bug?](Support)
 
 # Arma 3
 
