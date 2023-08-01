@@ -34,4 +34,4 @@ Une procédure alternative est disponible sur [ArmaDocs Terrain](https://armadoc
 
 Dans les précédentes version de GameRealisticMap, Mikero's Pbo Project était requis pour faire des mods prêts à l'emploi. Vous pouvez toujours l'utiliser  à la place de l'outil intégré. Voir les instructions sur cette page [Installer Pbo Project de Mikero](Mikero's-Pbo-Project-FR).
 
-Pour la plupart des utilisateurs l'outil intégré sera suffisant. Il n'est pas nécessaire d'utiliser les outils de Mikero.
+Pour la plupart des utilisateurs l'outil intégré sera suffisant. Il n'est pas nécessaire d'installer les outils de Mikero.
