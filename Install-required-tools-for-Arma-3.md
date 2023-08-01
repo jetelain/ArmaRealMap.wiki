@@ -22,10 +22,13 @@ Launch the Arma 3 Tools with Steam (or run `steam://run/233800`), in the main wi
 
 You may also, select "Extract Game Data", then click "Run". This optional step will required 40 GB of disk space, but will speedup a lot of operations.
 
-# 4. Install Mikero's Pbo Project (optional)
 
-In previous versions of GameRealisticMap, Mikero's Pbo Project was required to build a read-to-use mod. You can still use it instead of builtin PBO generation tool. See instructions on this page [Install Mikero's Pbo Project](Mikero's-Pbo-Project).
+# Alternatives (for your information)
 
-# Alternative
+## ArmaDocs 
 
 You may follow the alternative setup from [ArmaDocs Terrain](https://armadocs.gitlab.io/terrain/01starting/)
+
+## Mikero's Pbo Project
+
+In previous versions of GameRealisticMap, Mikero's Pbo Project was required to build a read-to-use mod. You can still use it instead of builtin PBO generation tool. See instructions on this page [Install Mikero's Pbo Project](Mikero's-Pbo-Project).
