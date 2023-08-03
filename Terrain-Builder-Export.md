@@ -1,4 +1,8 @@
-# **Available in version 0.4, not yet released** (PR #60 / Issue #41)
+# **Not yet released : Available in version 0.4** 
+
+This version should be available on Microsoft Store by August 9th
+
+PR #60 / Issue #41
 
 # 1. Generate files
 
