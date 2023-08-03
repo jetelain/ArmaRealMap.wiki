@@ -22,8 +22,6 @@ You may want to review generated files, then click "View in File Explorer". Some
 
 # 2. Import files
 
-Click on "Launch Terrain Builder", then follow instructions of the README.txt file.
+Click on "Launch Terrain Builder", then follow general instructions of the README.txt file.
 
-# 3. Edit and generate WRP with Terrain Builder
-
-Follow Community guides to use Terrain Builder.
+Refer to community guide on how to use Terrain Builder, the instructions remains general.
