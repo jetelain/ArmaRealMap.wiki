@@ -1,4 +1,4 @@
-**Available in version 0.4, not yet released** (PR #60 / Issue #41)
+# **Available in version 0.4, not yet released** (PR #60 / Issue #41)
 
 # 1. Generate files
 
