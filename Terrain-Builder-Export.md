@@ -24,4 +24,9 @@ You may want to review generated files, then click "View in File Explorer". Some
 
 Click on "Launch Terrain Builder", then follow general instructions of the README.txt file.
 
-Refer to community guide on how to use Terrain Builder, the instructions remains general.
+Refer to community guides on how to use Terrain Builder, the provided instructions remains general.
+
+## Object layers
+
+It's recommanded to create a layer for each text file generated.
+
