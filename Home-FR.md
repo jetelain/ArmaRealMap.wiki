@@ -2,6 +2,7 @@
 
 # Général
 
+- [Notes de publication](Release-Notes-FR) Nouveautés et correctifs récents
 - [Comment cela fonctionne ?](How-it-works-FR)
 - [Support : Besoin d'aide ? un bug trouvé ?](Support-FR)
 
