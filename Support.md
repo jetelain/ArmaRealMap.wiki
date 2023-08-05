@@ -2,7 +2,7 @@
 
 # Need help ? Found a bug ?
 
-- [Contact me on Discord](https://discord.gg/4uJa83mtkS) in game-realistic-map channel
+- [Contact me on Discord](https://discord.gg/9JTHHKWJPn) in game-realistic-map channel
 - [Open a discussion on GitHub](https://github.com/jetelain/ArmaRealMap/discussions/categories/general)
 - [Open an issue on GitHub](https://github.com/jetelain/ArmaRealMap/issues)
 
