@@ -18,6 +18,7 @@ PAS ENCORE DISPONIBLE : Prévu le 09/08/2023
 - NOUVEAU : Un rapport d'erreur peut être généré depuis le menu Aide pour faciliter le diagnostic (génère un fichier zip)
 - CORRIGÉ : les ponts longs fonctionnent désormais, ils peuvent désormais être construits avec plus d'un élément central
 - CORRIGÉ : les fenêtres contextuelles d'erreur affichent l'erreur sous-jacente au lieu d'un message générique
+- CORRIGÉ : des bandes apparaissait sur certaines cartes en raison d'une erreur de calcul interne 
 - AJUSTÉ : le délai de téléchargement des données OpenStreetMap a été augmenté à 5 minutes (au lieu de 3 minutes et 15 secondes)
 
 ### Assistance océanique
