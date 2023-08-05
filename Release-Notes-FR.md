@@ -40,7 +40,7 @@ Une texture spécifique est utilisée pour les sols océaniques / fonds marins. 
 ### Exportation vers Terrain Builder
 
 Vous pouvez maintenant générer une carte pour l'importer dans Terrain Builder, puis la modifier avec des outils classiques.
-Voir [Terrain Builder Export] (Terrain-Builder-Export) pour plus d'informations.
+Voir [Terrain Builder Export](Terrain-Builder-Export) pour plus d'informations.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/db9ac18e-5be9-4db2-8bf3-7be765bb6b0d)
 
