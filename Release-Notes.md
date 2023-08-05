@@ -1,4 +1,4 @@
-[French version](Release-Notes-FR)
+[Version française](Release-Notes-FR)
 
 # Release Notes
 
