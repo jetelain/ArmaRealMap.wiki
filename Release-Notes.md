@@ -15,9 +15,10 @@ NOT YET RELEASED : Planned on 2023-08-09
 - NEW: Fences/Walls can have corner objects such as columns
 - NEW: Hedges can have a natural render using random oriented bushes or small trees
 - NEW: World-wide support (including above latitude 60° North and below 60° South using JAXA data)
-- NEW: An error report  can be generated from the Help menu to ease diagnostics (generate a zip file)
+- NEW: An error report can be generated from the Help menu to ease diagnostics (generate a zip file)
 - FIXED: Long bridges now works, they can now be built with more than one middle element
 - FIXED: Error popups show the underlying error instead of a generic message
+- FIXED: Stripes appeared on some maps due to an internal computation error
 - TWEAKED: OpenStreetMap data download timeout have been increased to 5 minutes (instead of 3 minutes and 15 seconds)
 
 ### Ocean support 
