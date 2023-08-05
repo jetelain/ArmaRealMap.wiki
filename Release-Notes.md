@@ -1,3 +1,5 @@
+[French version](Release-Notes-FR)
+
 # Release Notes
 
 ## Beta 4 / Version 0.4
