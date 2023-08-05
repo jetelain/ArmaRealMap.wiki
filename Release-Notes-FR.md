@@ -9,7 +9,7 @@ PAS ENCORE DISPONIBLE : Prévu le 09/08/2023
 ### Résumé
 
 - NOUVEAU : Prise en charge des voies ferrées (segments droits uniquement)
-- NOUVEAU : Prise en charge de l'océan (élévation et texture du sol)
+- NOUVEAU : Prise en charge de l'océan (dénivelé et texture du sol)
 - NOUVEAU : Générer une carte au format de fichier Terrain Builder, pour éditer la carte avec des outils classiques
 - NOUVEAU : les clôtures/murs/haies peuvent utiliser des segments aléatoires
 - NOUVEAU : les clôtures/murs peuvent avoir des objets d'angle tels que des colonnes
