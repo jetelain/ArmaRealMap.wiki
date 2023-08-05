@@ -2,7 +2,8 @@
 
 # General
 
-- [How it works](How-it-works) ?
+- [Release notes](Release-Notes) New features and recent fixes
+- [How it works?](How-it-works)
 - [Support : Need help? Found a bug?](Support)
 
 # Arma 3
