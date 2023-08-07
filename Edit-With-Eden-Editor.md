@@ -43,6 +43,8 @@ Use "File > Open", then in the project drive go to the wrp file location, and op
 
 In the editor click on "Import from Eden Editor", then validate.
 
-Ensure that Arma 3 is closed, it locks mod files and will make mod generation fail.
+Note:
+- Ensure that Arma 3 is closed, it locks mod files and will make mod generation fail.
+- Ensure to enable all mods you used for mapping in GameRealisticMap Studio settings otherwise you will have a "file not found error".
 
 Save the file, and click on "Generate a mod for Arma 3" to re-generate the mod.
