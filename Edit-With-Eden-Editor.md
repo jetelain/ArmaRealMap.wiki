@@ -37,6 +37,8 @@ Objects that can be integrated are automatically moved to a new layer named "Map
 
 # 4. Open WRP in GameRealisticMap Studio
 
+NOT YET AVAILABLE. This operation the Beta 5 / Planned to be available on 2023-08-18.
+
 Use "File > Open", then in the project drive go to the wrp file location, and open it.
 
 In the editor click on "Import from Eden Editor", then validate.
