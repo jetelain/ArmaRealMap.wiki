@@ -4,7 +4,7 @@
 
 ## Bêta 4 / Version 0.4
 
-PAS ENCORE DISPONIBLE : Prévu le 09/08/2023
+Disponible depuis le 07/08/2023
 
 ### Résumé
 
