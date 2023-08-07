@@ -4,6 +4,8 @@
 
 ## Beta 4 / Version 0.4
 
+Available since 2023-08-07
+
 ### Summary
 
 - NEW: Railways support (only straight segments)
