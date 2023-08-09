@@ -20,6 +20,14 @@ Click on "Launch Terrain Builder", then follow general instructions of the READM
 
 Refer to community guides on how to use Terrain Builder, the provided instructions remains general.
 
+## Mapframe location
+
+Select UTM 31 N, it's the only location compatible with Arma 3 terrain making.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e5e1d821-1a67-4220-a1cd-4a2a45fce36d)
+
+This information has effect on generated map, it's only for Terrain Builder internal logic.
+
 ## Object layers
 
 It's recommanded to create a layer for each text file generated.
