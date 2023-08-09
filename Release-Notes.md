@@ -2,7 +2,7 @@
 
 # Release Notes
 
-## Beta 4 / Version 0.4.1
+## Beta 4 Fix 1 / Version 0.4.1
 
 Available since 2023-08-09
 
