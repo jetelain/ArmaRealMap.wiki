@@ -2,6 +2,17 @@
 
 # Notes de version
 
+## Bêta 4 Correctif 1 / Version 0.4.1
+
+Disponible depuis le 09/08/2023
+
+### Résumé
+
+- CORRIGÉ : Parfois la détection des chemins de fer faisait planter l'application
+- CORRIGÉ : certaines parties de la carte pouvait apparaître en blanc en raison d'un fichier manquant
+- CORRIGÉ : une erreur dans les compteurs de performances empêchait le lancement de la génération, l'erreur est désormais ignorée
+- CORRIGÉ : la plupart des cartes avec littoral étaient générées sous l'eau
+
 ## Bêta 4 / Version 0.4
 
 Disponible depuis le 07/08/2023
