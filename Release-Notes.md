@@ -2,6 +2,17 @@
 
 # Release Notes
 
+## Beta 4 / Version 0.4.1
+
+Available since 2023-08-09
+
+### Summary
+
+- FIXED: Sometime railroad detection crashed the application
+- FIXED: Some parts of the map may appeared white due to a missing file 
+- FIXED: An error in Performance Counters prevented generation launch, error is now ignored
+- FIXED: Most maps with coastline were generated underwater
+
 ## Beta 4 / Version 0.4
 
 Available since 2023-08-07
