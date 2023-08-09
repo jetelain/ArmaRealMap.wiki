@@ -1,9 +1,3 @@
-# **Not yet released : Available in version 0.4** 
-
-This version should be available on Microsoft Store by August 9th
-
-PR #60 / Issue #41
-
 # 1. Generate files
 
 Create your map like explained in [Create a map for Arma 3](Create-a-map-for-Arma-3), but instead of using "Generate a mod for Arma 3" button, use "Generate Map for Arma 3" and pick "Generate Map to Terrain Builder files".
