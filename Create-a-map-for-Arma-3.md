@@ -81,7 +81,7 @@ You may either use Terrain Builder to edit map, this tool is intend for experien
 
 Comparaison of features of two edit process:
 
-| Feature                   | Eden Editor       | Terrain Builder            |
+| Feature                   | [Eden Editor](Edit-With-Eden-Editor) | [Terrain Builder](Terrain-Builder-Export) |
 |---------------------------|-------------------|----------------------------|
 | Difficulty                | ★                | ★★★★★★ (1)               |
 | Speed                     | ★★★★            | ★★                        |
