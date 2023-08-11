@@ -89,13 +89,13 @@ Comparaison of features of two edit process:
 | Remove objects            | Yes               | Yes                        |
 | Replace objects           | Yes               | Yes                        |
 | Edit objects              | Yes               | Yes                        |
-| Edit terrain elevation    | With Deformer Mod | With Buldozer              |
-| Edit terrain textures     | No                | With Buldozer              |
+| Edit terrain elevation    | With Deformer Mod | With Buldozer or external editor |
+| Edit terrain textures     | No                | With Buldozer or external image editor |
 | Edit satellite image      | No                | With external image editor |
 | Edit roads                | No (2)            | Yes                        |
 | Size limit                | No limit          | ~30x30 Km with 1 m/px resolution (3) |
 
-(1) Terrain Builder is very difficult to configure and to use, but once mastered is extremely powerful.
+(1) Terrain Builder is difficult to configure and to use, but once mastered is extremely powerful.
 
 (2) You may use roads objects, but they are not real roads.
 
