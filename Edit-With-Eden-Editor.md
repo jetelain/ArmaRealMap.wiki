@@ -8,7 +8,22 @@ You may also subscribe to mod that allow access to all objects from eden editor 
 - [Eden Extended Objects](https://steamcommunity.com/sharedfiles/filedetails/?id=882231372)
 - [O&T Expansion Eden](https://steamcommunity.com/sharedfiles/filedetails/?id=1923321700)
 
-Enable the mod in the preset with your map in the Arma 3 Launcher, and start Arma 3.
+To be able to edit terrain elevation, you will also requires the [Deformer](https://steamcommunity.com/sharedfiles/filedetails/?id=2822758266) mod.
+
+To launch Arma 3 to edit your map, you can either use GameRealisticMap Studio or Arma 3 Launcher.
+
+With GameRealisticMap Studio:
+- From the home screen choose your map from recent list
+- Click on button "Import changes from Eden Editor"
+- Click on button "Launch Arma 3". The previous mods will be automatically activated if installed.
+
+With Arma 3 Launcher:
+- Choose the preset that have been generated for your map
+- Activate the mods
+  - CBA_A3
+  - Export to GameRealisticMap
+  - All additional mods 
+- Launch Arma 3
 
 # 2. Edit with Eden Editor
 
@@ -27,6 +42,10 @@ You can use hide modules to remove objects.
 Place a hide module to hide the object you want to edit. Then right click on the module, then click on "Re-create hidden objects".
 The object is re-created in an editable way at almost the same coordinates. Then you can move and/or rotate object.
 
+## Deform the terrain
+
+Use Deformer to change terrain.
+
 # 3. Export data
 
 In Eden Editor, in the Tool menu, click on "Export to GameRealisticMap Studio".
@@ -39,12 +58,16 @@ Objects that can be integrated are automatically moved to a new layer named "Map
 
 **NOT YET AVAILABLE. This operation requires Beta 5 / Planned to be available on 2023-08-18.**
 
-Use "File > Open", then in the project drive go to the wrp file location, and open it.
+If you have started Arma 3 with GameRealisticMap Studio, go back to GameRealisticMap Studio and click on "Refresh" button.
 
-In the editor click on "Import from Eden Editor", then validate.
+Otherwise, launch GameRealisticMap Studio, choose your map from the recent maps, and then click on "Import changes from Eden Editor".
+
+Check if everything is OK, then click on "Import from clipboard", then save the file.
 
 Note:
 - Ensure that Arma 3 is closed, it locks mod files and will make mod generation fail.
 - Ensure to enable all mods you used for mapping in GameRealisticMap Studio settings otherwise you will have a "file not found error".
 
-Save the file, and click on "Generate a mod for Arma 3" to re-generate the mod.
+Click on "Generate a mod for Arma 3" to re-generate the mod.
+
+If editing did go wrong, you can easily get back to a previous version of the map with the "File history". On the previous version, click on "Restore", then Save the file, and click again on "Generate a mod for Arma 3". Last 10 saved versions are kept to revert any wrong edit.
