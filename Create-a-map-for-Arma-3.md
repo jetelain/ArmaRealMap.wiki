@@ -99,4 +99,4 @@ Comparaison of features of two edit process:
 
 (2) You may use roads objects, but they are not real roads.
 
-(3) Terrain Builder can become really slow and may crash with large maps, it is limited to 32 bits, whereas Arma 3 is 64 bits. You may be able to create map larger, but it will cost you a lot of time.
+(3) Terrain Builder can become really slow and may crash with large maps, it is a 32 bits process, whereas Arma 3 is 64 bits. You may be able to create larger maps, but it will cost you a lot of time.
