@@ -1,6 +1,6 @@
 [Version française](Edit-With-Eden-Editor-FR)
 
-# 1. Setup
+# 1. Launch Arma with required mods
 
 Subscribe to the mod [Export to GameRealisticMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3016661145) on the Steam Workshop.
 
@@ -46,6 +46,8 @@ The object is re-created in an editable way at almost the same coordinates. Then
 
 Use Deformer to change terrain.
 
+Warning: Do not use the static terrain objects converter from Deformer. It's not intentionally supported by the export extension, and will cause major issues if the revision of the map mismatch. Deformer use ObjectID from the map that will change at each time the map is edited.
+
 # 3. Export data
 
 In Eden Editor, in the Tool menu, click on "Export to GameRealisticMap Studio".
@@ -54,7 +56,7 @@ All export data will be copied to the clipboard. You may want to save it to a te
 
 Objects that can be integrated are automatically moved to a new layer named "Map integrable (to remove)". All other objects cannot be integrated.
 
-# 4. Open WRP in GameRealisticMap Studio
+# 4. Import changes in GameRealisticMap Studio
 
 **NOT YET AVAILABLE. This operation requires Beta 5 / Planned to be available on 2023-08-18.**
 
