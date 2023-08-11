@@ -73,8 +73,30 @@ The generation process may have issue, or might do more job for you. Feel free t
 
 TODO / Find links to documentation
 
-## Edit with Eden editor and integrate to map
+## Edit with Eden editor and integrate to map, or export to Terrain Builder
 
-TODO / Tool not yet available
+You can use Eden Editor (Arma 3 builtin scenario editor) to edit map to improve the generator result. This is the recommended way for most users. See [Edit With Eden Editor](Edit-With-Eden-Editor).
 
+You may either use Terrain Builder to edit map, this tool is intend for experienced terrain makers. See [Terrain Builder Export](Terrain-Builder-Export).
 
+Comparaison of features of two edit process:
+
+| Feature                   | Eden Editor       | Terrain Builder            |
+|---------------------------|-------------------|----------------------------|
+| Difficulty                | ★                | ★★★★★★ (1)               |
+| Speed                     | ★★★★            | ★★                        |
+| Add objects               | Yes               | Yes                        |
+| Remove objects            | Yes               | Yes                        |
+| Replace objects           | Yes               | Yes                        |
+| Edit objects              | Yes               | Yes                        |
+| Edit terrain elevation    | With Deformer Mod | With Buldozer              |
+| Edit terrain textures     | No                | With Buldozer              |
+| Edit satellite image      | No                | With external image editor |
+| Edit roads                | No (2)            | Yes                        |
+| Size limit                | No limit          | ~30x30 Km with 1 m/px resolution (3) |
+
+(1) Terrain Builder is very difficult to configure and to use, but once mastered is extremely powerful.
+
+(2) You may use roads objects, but they are not real roads.
+
+(3) Terrain Builder can become really slow and may crash with large maps, it is limited to 32 bits, whereas Arma 3 is 64 bits. You may be able to create map larger, but it will cost you a lot of time.
