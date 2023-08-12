@@ -18,12 +18,16 @@ To be able to edit terrain elevation, you will also requires the [Deformer](http
 
 To launch Arma 3 to edit your map, you can either use GameRealisticMap Studio or Arma 3 Launcher.
 
-With GameRealisticMap Studio:
+## With GameRealisticMap Studio
 - From the home screen choose your map from recent list
 - Click on button "Import changes from Eden Editor"
 - Click on button "Launch Arma 3". The previous mods will be automatically activated if installed.
 
-With Arma 3 Launcher:
+| Home Screen | Import from Eden button | Launch Arma 3 |
+|----------|----------|----------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a7363c45-d7af-401f-965f-fa233d5a63cd) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/bd4d09b7-7c6f-4659-81bf-4c8fce87a797) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/bb91d459-45bf-4551-8545-e5ed5849bfbb) |
+
+##  With Arma 3 Launcher
 - Choose the preset that have been generated for your map
 - Activate the mods
   - CBA_A3
@@ -31,30 +35,33 @@ With Arma 3 Launcher:
   - All additional mods 
 - Launch Arma 3
 
+| Choose preset | Activate mods | Launch Arma |
+|---------------|-------------|-------------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/7ed0c63e-dd52-4448-be33-240d4ff60237) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/2cccf602-44ef-4be4-8f01-64264c936400) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/0e0a4fac-ea3f-453d-bd40-b3b9aaf2df3b) |
+
 # 2. Edit with Eden Editor
 
 ## Add objects
 
-Add objects on the map by using the regular way.
+Add objects on the map the regular way.
 
 Please note: Not all objects can be integrated into the map. The export process will filter automatically objects: non exportable objects will be ignored. 
 
 ## Remove objects
 
 You can use this modules to remove objects:
-- Edit Terrain Object, and select Hide status : Allows to hide a specific object
-- Hide Terrain Objects : Allow to hide all objects within an area
+- Edit Terrain Object, and select Hide status : hide/remove a specific object
+- Hide Terrain Objects : hide/remove all objects within an area
 
 ![Modules list](https://github.com/jetelain/ArmaRealMap/assets/33651126/6a7bd343-3803-4642-881b-5729d27f3c7b)
 
-
 ## Edit objects
 
-Right click on the center of the object, then choose "Edit Object".
+Right click on the center of the object, then choose "Edit Object". Object will removed using a "Edit Terrain Object" and an editable object will replace it.
 
-![Edit Object context menu](https://github.com/jetelain/ArmaRealMap/assets/33651126/e01cefdd-9694-4a5f-9463-353b1e4267d5)
-
-Object will removed using a "Edit Terrain Object" and an editable object will replace it.
+| Right click and "Edit Object" | Object becomes editable | Move object |
+|------------------|-------------------------|---------------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ce60a53a-f42b-4542-8023-53065e27f254) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a5f3bda7-a787-4535-bc3c-ecdedd662a24) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/811d7e75-1683-4c6c-a8d7-1954da5a6f21) |
 
 It might not apply to correct object, remove module and object and try an other location.
 
@@ -72,7 +79,6 @@ In Eden Editor, in the Tool menu, click on "Export to GameRealisticMap Studio".
 
 ![Tool Menu](https://github.com/jetelain/ArmaRealMap/assets/33651126/07bf49a9-a080-438f-9260-5f2ed780c736)
 
-
 All export data will be copied to the clipboard. You may want to save it to a text file with a tool like notepad or notepad++ to have a backup.
 
 Objects that can be integrated are automatically moved to a new layer named "Integrable to map (to remove)". All other objects cannot be integrated.
@@ -85,6 +91,8 @@ If you have started Arma 3 with GameRealisticMap Studio, go back to GameRealisti
 
 Otherwise, launch GameRealisticMap Studio, choose your map from the recent maps, and then click on "Import changes from Eden Editor".
 
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/1855670c-82f0-426d-b275-8531353a3353)
+
 Check if everything is OK, then click on "Import from clipboard", then save the file.
 
 Note:
@@ -93,4 +101,8 @@ Note:
 
 Click on "Generate a mod for Arma 3" to re-generate the mod.
 
-If editing did go wrong, you can easily get back to a previous version of the map with the "File history". On the previous version, click on "Restore", then Save the file, and click again on "Generate a mod for Arma 3". Last 10 saved versions are kept to revert any wrong edit.
+# Something went wrong ?
+
+If editing went wrong, you can easily get back to a previous version of the map with the "File history". On the previous version, click on "Restore", then Save the file, and click again on "Generate a mod for Arma 3". Last 10 saved versions are kept to revert any wrong edit.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/15e65175-6d96-49a7-a056-769aadb87580)
