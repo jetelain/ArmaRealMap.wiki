@@ -41,12 +41,24 @@ Please note: Not all objects can be integrated into the map. The export process 
 
 ## Remove objects
 
-You can use hide modules to remove objects.
+You can use this modules to remove objects:
+- Edit Terrain Object, and select Hide status : Allows to hide a specific object
+- Hide Terrain Objects : Allow to hide all objects within an area
+
+![Modules list](https://github.com/jetelain/ArmaRealMap/assets/33651126/6a7bd343-3803-4642-881b-5729d27f3c7b)
+
 
 ## Edit objects
 
-Place a hide module to hide the object you want to edit. Then right click on the module, then click on "Re-create hidden objects".
-The object is re-created in an editable way at almost the same coordinates. Then you can move and/or rotate object.
+Right click on the center of the object, then choose "Edit Object".
+
+![Edit Object context menu](https://github.com/jetelain/ArmaRealMap/assets/33651126/e01cefdd-9694-4a5f-9463-353b1e4267d5)
+
+Object will removed using a "Edit Terrain Object" and an editable object will replace it.
+
+It might not apply to correct object, remove module and object and try an other location.
+
+If it does not work, use instead a Edit Terrain Object module. Once you have placed the module on the correct object,  right click on the module, then click on "Recreate hidden objects".
 
 ## Deform the terrain
 
@@ -58,9 +70,12 @@ Warning: Do not use the static terrain objects converter from Deformer. It's not
 
 In Eden Editor, in the Tool menu, click on "Export to GameRealisticMap Studio".
 
+![Tool Menu](https://github.com/jetelain/ArmaRealMap/assets/33651126/07bf49a9-a080-438f-9260-5f2ed780c736)
+
+
 All export data will be copied to the clipboard. You may want to save it to a text file with a tool like notepad or notepad++ to have a backup.
 
-Objects that can be integrated are automatically moved to a new layer named "Map integrable (to remove)". All other objects cannot be integrated.
+Objects that can be integrated are automatically moved to a new layer named "Integrable to map (to remove)". All other objects cannot be integrated.
 
 # 4. Import changes in GameRealisticMap Studio
 
