@@ -1,5 +1,11 @@
 [Version française](Edit-With-Eden-Editor-FR)
 
+# Introduction
+
+[Eden Editor (also called 3DEN Editor)](https://community.bistudio.com/wiki/Category:Eden_Editor) is the Arma 3 builtin scenario editor. With specific extensions you can use this editor to edit [map generated with GameRealisticMap Studio](Create-a-map-for-Arma-3).
+
+Note: Not all features from Eden Editor can be integrated to the map, many aspects will remain part of the scenario and wont be able to be integrated to the map.
+
 # 1. Launch Arma with required mods
 
 Subscribe to the mod [Export to GameRealisticMap](https://steamcommunity.com/sharedfiles/filedetails/?id=3016661145) on the Steam Workshop.
