@@ -75,6 +75,30 @@ Le processus de génération peut comporter des défauts, ou pourrait faire plus
 
 TODO / Donner des liens vers les documentations
 
-## Modifier avec l'éditeur Eden et intégrer à la carte
+## Modifier avec l'éditeur Eden et intégrer à la carte ou exportez-le vers Terrain Builder
 
-TODO / Outil pas encore disponible
+Vous pouvez utiliser Eden Editor (éditeur de scénario intégré à Arma 3) pour modifier la carte afin d'améliorer le résultat du générateur. C'est la méthode recommandée pour la plupart des utilisateurs. Voir [Modifier avec Eden Editor](Edit-With-Eden-Editor-FR).
+
+Vous pouvez soit utiliser Terrain Builder pour éditer la carte, cet outil est destiné aux créateurs de terrain expérimentés. Voir [Terrain Builder Export](Terrain-Builder-Export).
+
+Comparaison des fonctionnalités de deux processus d'édition :
+
+| Caractéristique | [Éditeur Eden](Éditer-Avec-Éditeur Eden) | [Terrain Builder](Terrain-Builder-Export) |
+|---------------------------|-------------------|- ---------------------------|
+| Difficulté | ★ | ★★★★★★ (1) |
+| Vitesse | ★★★★ | ★★ |
+| Ajouter des objets | Oui | Oui |
+| Supprimer des objets | Oui | Oui |
+| Remplacer les objets | Oui | Oui |
+| Modifier les objets | Oui | Oui |
+| Modifier l'élévation du terrain | Avec mod déformateur | Avec Buldozer ou éditeur externe |
+| Modifier les textures de terrain | Non | Avec Buldozer ou éditeur d'image externe |
+| Modifier l'image satellite | Non | Avec éditeur d'image externe |
+| Modifier les routes | Non (2) | Oui |
+| Limite de taille | Aucune limite | ~30x30 Km avec une résolution de 1 m/px (3) |
+
+(1) Terrain Builder est difficile à configurer et à utiliser, mais une fois maîtrisé, il est extrêmement puissant.
+
+(2) Vous pouvez utiliser des objets routes, mais ce ne sont pas de vraies routes.
+
+(3) Terrain Builder peut devenir très lent et planter avec de grandes cartes, c'est un processus de 32 bits, alors qu'Arma 3 est de 64 bits. Vous pourrez peut-être créer des cartes plus grandes, mais cela vous coûtera beaucoup de temps.
