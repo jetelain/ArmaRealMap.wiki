@@ -79,11 +79,11 @@ TODO / Donner des liens vers les documentations
 
 Vous pouvez utiliser Eden Editor (éditeur de scénario intégré à Arma 3) pour modifier la carte afin d'améliorer le résultat du générateur. C'est la méthode recommandée pour la plupart des utilisateurs. Voir [Modifier avec Eden Editor](Edit-With-Eden-Editor-FR).
 
-Vous pouvez soit utiliser Terrain Builder pour éditer la carte, cet outil est destiné aux créateurs de terrain expérimentés. Voir [Terrain Builder Export](Terrain-Builder-Export).
+Vous pouvez également utiliser Terrain Builder pour éditer la carte, cet outil est destiné aux créateurs de terrain expérimentés. Voir [Terrain Builder Export](Terrain-Builder-Export).
 
 Comparaison des fonctionnalités de deux processus d'édition :
 
-| Caractéristique | [Éditeur Eden](Edit-Width-Eden-Editor-FR) | [Terrain Builder](Terrain-Builder-Export) |
+| Caractéristique | [Éditeur Eden](Edit-With-Eden-Editor-FR) | [Terrain Builder](Terrain-Builder-Export) |
 |---------------------------|-------------------|----------------------------|
 | Difficulté | ★ | ★★★★★★ (1) |
 | Vitesse | ★★★★ | ★★ |
@@ -91,7 +91,7 @@ Comparaison des fonctionnalités de deux processus d'édition :
 | Supprimer des objets | Oui | Oui |
 | Remplacer les objets | Oui | Oui |
 | Modifier les objets | Oui | Oui |
-| Modifier l'élévation du terrain | Avec mod déformateur | Avec Buldozer ou éditeur externe |
+| Modifier l'élévation du terrain | Avec le mod Deformer | Avec Buldozer ou éditeur externe |
 | Modifier les textures de terrain | Non | Avec Buldozer ou éditeur d'image externe |
 | Modifier l'image satellite | Non | Avec éditeur d'image externe |
 | Modifier les routes | Non (2) | Oui |
@@ -101,4 +101,4 @@ Comparaison des fonctionnalités de deux processus d'édition :
 
 (2) Vous pouvez utiliser des objets routes, mais ce ne sont pas de vraies routes.
 
-(3) Terrain Builder peut devenir très lent et planter avec de grandes cartes, c'est un processus de 32 bits, alors qu'Arma 3 est de 64 bits. Vous pourrez peut-être créer des cartes plus grandes, mais cela vous coûtera beaucoup de temps.
+(3) Terrain Builder peut devenir très lent et planter avec de grandes cartes, c'est un processus 32 bits, alors qu'Arma 3 est 64 bits. Vous pourrez peut-être créer des cartes plus grandes, mais cela vous coûtera beaucoup de temps.
