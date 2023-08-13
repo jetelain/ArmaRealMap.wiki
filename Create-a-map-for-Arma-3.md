@@ -77,7 +77,7 @@ TODO / Find links to documentation
 
 You can use Eden Editor (Arma 3 builtin scenario editor) to edit map to improve the generator result. This is the recommended way for most users. See [Edit With Eden Editor](Edit-With-Eden-Editor).
 
-You may either use Terrain Builder to edit map, this tool is intend for experienced terrain makers. See [Terrain Builder Export](Terrain-Builder-Export).
+You may otherwise use Terrain Builder to edit map, this tool is intend for experienced terrain makers. See [Terrain Builder Export](Terrain-Builder-Export).
 
 Comparaison of features of two edit process:
 
