@@ -83,8 +83,8 @@ Vous pouvez soit utiliser Terrain Builder pour éditer la carte, cet outil est d
 
 Comparaison des fonctionnalités de deux processus d'édition :
 
-| Caractéristique | [Éditeur Eden](Éditer-Avec-Éditeur Eden) | [Terrain Builder](Terrain-Builder-Export) |
-|---------------------------|-------------------|- ---------------------------|
+| Caractéristique | [Éditeur Eden](Edit-Width-Eden-Editor-FR) | [Terrain Builder](Terrain-Builder-Export) |
+|---------------------------|-------------------|----------------------------|
 | Difficulté | ★ | ★★★★★★ (1) |
 | Vitesse | ★★★★ | ★★ |
 | Ajouter des objets | Oui | Oui |
