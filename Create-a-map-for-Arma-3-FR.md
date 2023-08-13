@@ -79,7 +79,7 @@ TODO / Donner des liens vers les documentations
 
 Vous pouvez utiliser Eden Editor (éditeur de scénario intégré à Arma 3) pour modifier la carte afin d'améliorer le résultat du générateur. C'est la méthode recommandée pour la plupart des utilisateurs. Voir [Modifier avec Eden Editor](Edit-With-Eden-Editor-FR).
 
-Vous pouvez également utiliser Terrain Builder pour éditer la carte, cet outil est destiné aux créateurs de terrain expérimentés. Voir [Terrain Builder Export](Terrain-Builder-Export).
+Sinon, vous pouvez utiliser Terrain Builder pour éditer la carte, cet outil est destiné aux créateurs de terrain expérimentés. Voir [Terrain Builder Export](Terrain-Builder-Export).
 
 Comparaison des fonctionnalités de deux processus d'édition :
 
