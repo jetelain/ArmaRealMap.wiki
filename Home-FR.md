@@ -22,6 +22,6 @@
 
 ## Améliorer le résultat
 
-- Éditer et améliorer OpenStreetMap
+- Éditer et améliorer les données OpenStreetMap
 - Creation de terrain basique: [Modifier avec l'éditeur Eden](Edit-With-Eden-Editor-FR) (disponible dans la beta 5, prévue le 18/08/2023)
 - Creation de terrain avancée: [Export to Terrain Buillder](Terrain-Builder-Export) (En anglais)
