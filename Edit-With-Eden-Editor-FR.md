@@ -60,7 +60,7 @@ Vous pouvez utiliser ces modules pour supprimer des objets :
 Faites un clic droit au centre de l'objet, puis choisissez "Modifier l'objet". L'objet sera supprimé à l'aide d'un "Modifier l'objet de terrain" et un objet modifiable le remplacera.
 
 | Clic droit et "Modifier l'objet" | L'objet devient modifiable | Déplacer l'objet |
-|-----------------|------------------------------|---- -----------|
+|-----------------|------------------------------|---------------|
 | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ce60a53a-f42b-4542-8023-53065e27f254) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a5f3bda7-a787-4535-bc3c-ecdedd662a24) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/811d7e75-1683-4c6c-a8d7-1954da5a6f21) |
 
 Il se peut que cela ne s'applique pas à l'objet souhaité, supprimer le module et l'objet et essayer un autre emplacement.
