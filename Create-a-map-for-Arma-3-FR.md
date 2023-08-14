@@ -95,7 +95,7 @@ Comparaison des fonctionnalités de deux processus d'édition :
 | Modifier les textures de terrain | Non | Avec Buldozer ou éditeur d'image externe |
 | Modifier l'image satellite | Non | Avec éditeur d'image externe |
 | Modifier les routes | Non (2) | Oui |
-| Limite de taille | Aucune limite | ~30x30 Km avec une résolution de 1 m/px (3) |
+| Limite de taille | Aucune limite | ~40x40 Km avec une résolution de 1 m/px (3) |
 
 (1) Terrain Builder est difficile à apprendre, mais une fois maîtrisé, il est extrêmement puissant.
 
