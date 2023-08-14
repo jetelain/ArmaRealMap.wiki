@@ -2,6 +2,57 @@
 
 # Notes de version
 
+## Beta 5 / Version 0.5 
+
+Prévue le 15/08/2023
+
+### Résumé
+
+- NOUVEAU : Modifier avec Eden Editor
+- NOUVEAU : Générer un mod à partir d'un fichier WRP
+- NOUVEAU : Les mods générés récemment sont affichés sur l'écran d'accueil
+- AJUSTÉ : Modification des textures d'images satellites pour réduire l'effet de grille
+- AJUSTÉ : L'exportation du générateur de terrain divise les grandes images en images plus petites pour éviter certains problèmes de performances
+- AJUSTÉ : Les entrées de l'utilisateur sont validées lors de la création de la carte
+- AJUSTÉ : Les valeurs automatiques sont affichées dans les champs concernés
+- CORRIGÉ : La détection des voies ferrées peut avoir planté l'application
+- CORRIGÉ : L'erreur "Attribute id already exists" pouvait se produire dans certaines régions
+- CORRIGÉ : Le nom de fichier TML était incorrect pour certains mods
+
+### Modifier avec Eden Editor
+
+Cette fonctionnalité est destinée à fournir une manière plus simple d'éditer les cartes générées.
+
+Elle peut être utilisé pour corriger l'emplacement des objets, ajouter ou supprimer des objets. Voir [Modifier avec Eden Editor](Edit-With-Eden-Editor-FR).
+
+| Clic droit et "Modifier l'objet" | L'objet devient modifiable | Déplacer l'objet |
+|-----------------|------------------------------|---- -----------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ce60a53a-f42b-4542-8023-53065e27f254) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a5f3bda7-a787-4535-bc3c-ecdedd662a24) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/811d7e75-1683-4c6c-a8d7-1954da5a6f21) |
+
+Cela n'est pas aussi puissant que l'édition avec Terrain Builder, mais c'est beaucoup plus accessible. Voir [Modifier avec l'éditeur Eden et intégrer à la carte, ou exporter vers Terrain Builder](https://github.com/jetelain/ArmaRealMap/wiki/Create-a-map-for-Arma-3-FR#modifier-avec-l%C3%A9diteur-eden-et-int%C3%A9grer-%C3%A0-la-carte-ou-exportez-le-vers-terrain-builder) pour une comparaison des processus d'édition.
+
+### Écran d'accueil
+
+Liste des mods récemment générés (les exportations vers Terrain Builder ne sont pas encore incluses) :
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/8355f6a8-c95a-4c33-9830-c24ed402f81d)
+
+### Générer un mod à partir d'un fichier WRP
+
+Vous pouvez ouvrir un fichier WRP à partir du Project Drive, généralement généré avec Terrain Builder ou avec GameRealisticMap, et générer un mod avec le générateur intégré.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/518bf8e7-4105-4f8a-84cf-e3d62f6e5ab8)
+
+Remarque : dans la version actuelle, le générateur suppose que les fichiers PNG ont été converties en PAA.
+
+### Textures des images satellites
+
+Dans le processus de génération de carte, une "fausse image satellite" est construite en utilisant les couleurs des textures du terrain. Ceci est destiné à réduire l'écart de couleur entre l'image satellite (utilisée loin de la caméra) et la texture du sol (utilisée près de la caméra).
+
+Les textures ont été remplacées par une couleur unie pour éviter un "effet de grille".
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/7749beab-4eaf-4854-af6d-85b756414998)
+
 ## Bêta 4 Correctif 1 / Version 0.4.1
 
 Disponible depuis le 09/08/2023
