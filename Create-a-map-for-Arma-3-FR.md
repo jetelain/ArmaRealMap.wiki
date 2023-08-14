@@ -85,7 +85,7 @@ Comparaison des fonctionnalités de deux processus d'édition :
 
 | Caractéristique | [Éditeur Eden](Edit-With-Eden-Editor-FR) | [Terrain Builder](Terrain-Builder-Export) |
 |---------------------------|-------------------|----------------------------|
-| Difficulté | ★ | ★★★★★★ (1) |
+| Difficulté | ★★ | ★★★★★★ (1) |
 | Vitesse | ★★★★ | ★★ |
 | Ajouter des objets | Oui | Oui |
 | Supprimer des objets | Oui | Oui |
@@ -97,7 +97,7 @@ Comparaison des fonctionnalités de deux processus d'édition :
 | Modifier les routes | Non (2) | Oui |
 | Limite de taille | Aucune limite | ~30x30 Km avec une résolution de 1 m/px (3) |
 
-(1) Terrain Builder est difficile à configurer et à utiliser, mais une fois maîtrisé, il est extrêmement puissant.
+(1) Terrain Builder est difficile à apprendre, mais une fois maîtrisé, il est extrêmement puissant.
 
 (2) Vous pouvez utiliser des objets routes, mais ce ne sont pas de vraies routes.
 
