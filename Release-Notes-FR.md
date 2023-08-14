@@ -26,7 +26,7 @@ Cette fonctionnalité est destinée à fournir une manière plus simple d'édite
 Elle peut être utilisé pour corriger l'emplacement des objets, ajouter ou supprimer des objets. Voir [Modifier avec Eden Editor](Edit-With-Eden-Editor-FR).
 
 | Clic droit et "Modifier l'objet" | L'objet devient modifiable | Déplacer l'objet |
-|-----------------|------------------------------|---- -----------|
+|-----------------|------------------------------|---------------|
 | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ce60a53a-f42b-4542-8023-53065e27f254) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a5f3bda7-a787-4535-bc3c-ecdedd662a24) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/811d7e75-1683-4c6c-a8d7-1954da5a6f21) |
 
 Cela n'est pas aussi puissant que l'édition avec Terrain Builder, mais c'est beaucoup plus accessible. Voir [Modifier avec l'éditeur Eden et intégrer à la carte, ou exporter vers Terrain Builder](https://github.com/jetelain/ArmaRealMap/wiki/Create-a-map-for-Arma-3-FR#modifier-avec-l%C3%A9diteur-eden-et-int%C3%A9grer-%C3%A0-la-carte-ou-exportez-le-vers-terrain-builder) pour une comparaison des processus d'édition.
