@@ -2,6 +2,58 @@
 
 # Release Notes
 
+## Beta 5 / Version 0.5 
+
+Release planned on 2023-15-08
+
+### Summary
+
+- NEW: Edit with Eden Editor
+- NEW: Generate a mod from a WRP file
+- NEW: Recent generated mods are displayed in the home screen
+- TWEAKED: Change of satellite image textures to reduce the grid effect
+- TWEAKED: Terrain builder export split large images into smaller images to avoid some performance issues
+- TWEAKED: User inputs are validated in map creation
+- TWEAKED: Automatic values are displayed in relevant fields
+- FIXED: Railroad detection may have crashed application
+- FIXED: Error "Attribute id already exists" could occurs on some regions
+- FIXED: TML filename was incorrect for some mods
+
+### Edit with Eden Editor
+
+This feature is intend to allow a simpler way of editing generated map.
+
+It can used to fix objects location, add or remove objects. See [Edit With Eden Editor](Edit-With-Eden-Editor).
+
+| Right click and "Edit Object" | Object becomes editable | Move object |
+|------------------|-------------------------|---------------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ce60a53a-f42b-4542-8023-53065e27f254) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a5f3bda7-a787-4535-bc3c-ecdedd662a24) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/811d7e75-1683-4c6c-a8d7-1954da5a6f21) |
+
+It's not as powerful as Terrain Builder editing, but it is much more accessible. See [Edit with Eden editor and integrate to map, or export to Terrain Builder](https://github.com/jetelain/ArmaRealMap/wiki/Create-a-map-for-Arma-3#edit-with-eden-editor-and-integrate-to-map-or-export-to-terrain-builder) for a comparaison of editing processes.
+
+### Home screen
+
+List of recently generated mods (exports to terrain builder are not yet included):
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/8355f6a8-c95a-4c33-9830-c24ed402f81d)
+
+### Generate mod from a WRP file
+
+You can open a WRP file from the project drive, typically generated with Terrain Builder or with GameRealisticMap, and generate a mod with the builtin generator.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/518bf8e7-4105-4f8a-84cf-e3d62f6e5ab8)
+
+Note: In current version, the generator assumes that PNG have been already converted to PAA.
+
+### Satellite image textures
+
+In map generation process a "fake satellite image" is built using colors from terrain texture. This is intend to reduce the color gap between satellite image (used far from the camera) and ground texture (used near the camera).
+
+Textures have been replaced by a solid color to avoid a "grid effect".
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/7749beab-4eaf-4854-af6d-85b756414998)
+
+
 ## Beta 4 Fix 1 / Version 0.4.1
 
 Available since 2023-08-09
