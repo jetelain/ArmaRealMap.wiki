@@ -19,3 +19,9 @@
 
 - [Créer une carte pour Arma 3](Create-a-map-for-Arma-3-FR)
 - [Créer un style de carte pour Arma 3](Create-an-asset-configuration-for-Arma-3-FR)
+
+## Améliorer le résultat
+
+- Éditer et améliorer OpenStreetMap
+- Creation de terrain basique: [Modifier avec l'éditeur Eden](Edit-With-Eden-Editor-FR) (disponible dans la beta 5, prévue le 18/08/2023)
+- Creation de terrain avancée: [Export to Terrain Buillder](Terrain-Builder-Export) (En anglais)
