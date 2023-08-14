@@ -93,7 +93,7 @@ Comparaison of features of two edit process:
 | Edit terrain textures     | No                | With Buldozer or external image editor |
 | Edit satellite image      | No                | With external image editor |
 | Edit roads                | No (2)            | Yes                        |
-| Size limit                | No limit          | ~30x30 Km with 1 m/px resolution (3) |
+| Size limit                | No limit          | ~40x40 Km with 1 m/px resolution (3) |
 
 (1) Terrain Builder is difficult to learn, but once mastered is extremely powerful.
 
