@@ -83,7 +83,7 @@ Comparaison of features of two edit process:
 
 | Feature                   | [Eden Editor](Edit-With-Eden-Editor) | [Terrain Builder](Terrain-Builder-Export) |
 |---------------------------|-------------------|----------------------------|
-| Difficulty                | ★                | ★★★★★★ (1)               |
+| Difficulty                | ★★               | ★★★★★★ (1)               |
 | Speed                     | ★★★★            | ★★                        |
 | Add objects               | Yes               | Yes                        |
 | Remove objects            | Yes               | Yes                        |
@@ -95,7 +95,7 @@ Comparaison of features of two edit process:
 | Edit roads                | No (2)            | Yes                        |
 | Size limit                | No limit          | ~30x30 Km with 1 m/px resolution (3) |
 
-(1) Terrain Builder is difficult to configure and to use, but once mastered is extremely powerful.
+(1) Terrain Builder is difficult to learn, but once mastered is extremely powerful.
 
 (2) You may use roads objects, but they are not real roads.
 
