@@ -11,7 +11,7 @@ Release planned on 2023-08-15
 - NEW: Edit with Eden Editor
 - NEW: Generate a mod from a WRP file
 - NEW: Recent generated mods are displayed in the home screen
-- TWEAKED: Change of satellite image textures to reduce the grid effect
+- TWEAKED: Changed satellite image textures to reduce the grid effect
 - TWEAKED: Terrain builder export split large images into smaller images to avoid some performance issues
 - TWEAKED: User inputs are validated in map creation
 - TWEAKED: Automatic values are displayed in relevant fields
