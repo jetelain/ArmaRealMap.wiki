@@ -83,7 +83,7 @@ Disponible depuis le 07/08/2023
 - CORRIGÉ : des bandes apparaissait sur certaines cartes en raison d'une erreur de calcul interne 
 - AJUSTÉ : le délai de téléchargement des données OpenStreetMap a été augmenté à 5 minutes (au lieu de 3 minutes et 15 secondes)
 
-### Assistance océanique
+### Prise en charge de l'océan
 
 L'océan/mer est maintenant pris en charge, ce qui permet de créer des cartes d'îles ou de côtes.
 
