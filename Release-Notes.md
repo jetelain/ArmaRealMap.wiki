@@ -4,7 +4,7 @@
 
 ## Beta 5 / Version 0.5 
 
-Release planned on 2023-08-15
+Available since 2023-08-15
 
 ### Summary
 
