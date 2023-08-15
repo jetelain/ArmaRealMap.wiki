@@ -85,8 +85,6 @@ Les objets pouvant être intégrés sont automatiquement déplacés vers un nouv
 
 # 4. Importer les modifications dans GameRealisticMap Studio
 
-**PAS ENCORE DISPONIBLE. Cette opération nécessite la version bêta 5 / Prévu pour être disponible le 18/08/2023.**
-
 Si vous avez démarré Arma 3 avec GameRealisticMap Studio, revenez à GameRealisticMap Studio et cliquez sur le bouton "Actualiser".
 
 Sinon, lancez GameRealisticMap Studio, choisissez votre carte parmi les cartes récentes, puis cliquez sur "Importer les modifications depuis Eden Editor".
