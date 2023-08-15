@@ -23,5 +23,5 @@
 ## Improve result
 
 - Edit and improve OpenStreetMap data 
-- Basic terrain making: [Edit with Eden editor](Edit-With-Eden-Editor) (available in beta 5, planned 2023-08-18)
+- Basic terrain making: [Edit with Eden editor](Edit-With-Eden-Editor)
 - Advanced terrain making: [Export to Terrain Buillder](Terrain-Builder-Export)
