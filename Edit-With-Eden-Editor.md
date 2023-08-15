@@ -85,8 +85,6 @@ Objects that can be integrated are automatically moved to a new layer named "Int
 
 # 4. Import changes in GameRealisticMap Studio
 
-**NOT YET AVAILABLE. This operation requires Beta 5 / Planned to be available on 2023-08-18.**
-
 If you have started Arma 3 with GameRealisticMap Studio, go back to GameRealisticMap Studio and click on "Refresh" button.
 
 Otherwise, launch GameRealisticMap Studio, choose your map from the recent maps, and then click on "Import changes from Eden Editor".
