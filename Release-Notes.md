@@ -2,6 +2,30 @@
 
 # Release Notes
 
+## Beta 6 / Version 0.6
+
+Planned on 2023-08-29
+
+### Summary
+
+- NEW: Support for Vineyards, Orchards and Tee rows
+- NEW: Default areas filling
+- FIXED: Footsteps where not audible on maps processed with builtin PBO generator
+- FIXED: Ocean depth was shifted around 450m north-east
+- FIXED: Some areas filling was never ending
+- TWEAKED: Export/import from Eden is now done into multiple parts if size exceed Arma 3 limits.
+- TWEAKED: Memory usage have been drastically reduced when filling large areas
+
+### Vineyards
+
+### Orchards 
+
+### Tee rows
+
+### Default areas
+
+### Multiple part Eden export/import
+
 ## Beta 5 / Version 0.5 
 
 Available since 2023-08-15
