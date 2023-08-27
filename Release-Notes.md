@@ -18,13 +18,46 @@ Planned on 2023-08-29
 
 ### Vineyards
 
+Vineyards areas are collected from OpenStreetMap data. In the asset configuration, you can specify the position of rows using composition or individuals objects.
+
+Preview with CentralEurope builtin asset configuration:
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/d0d2c7b0-80a0-4864-a6d1-0b3091682b9f)
+
 ### Orchards 
+
+Orchards areas are collected from OpenStreetMap data:
+- Large areas will be generated with tree rows
+- Smaller area will be generated with randomly placed trees
+
+Preview with CentralEurope builtin asset configuration:
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/aaede1af-2efe-4d89-a872-15ee9f984db3)
 
 ### Tee rows
 
+Tree rows are also collected from OpenStreetMap, and generated with tree rows.
+
 ### Default areas
 
+The studio use to allow you to specify default areas filling objects, but they were not used. Objects are now used to fill "blank" areas.
+
+The CentralEurope asset configuration does not includes default areas. You have to create your own asset configuration to use that feature.
+
+### Very large areas support
+
+Fixes included in this version, allows you to generate large maps with a lot of objects with lower memory requirements. Anyway the processing time remain very long (multiple hours).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a50a1a41-0b65-4e79-a626-2e5b4b5eda03)
+
 ### Multiple part Eden export/import
+
+Arma 3 limits to 10 Mo the size of strings. Previous export function may exceed this limit and made the export/import process impossible.
+
+Export size have been optimized to be much more smaller, and is automatically break down into multiple parts if size exceed Arma 3 limits.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/02ed5db4-ee24-4063-a4a4-ff8282a86199)
+
 
 ## Beta 5 / Version 0.5 
 
