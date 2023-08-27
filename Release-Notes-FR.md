@@ -2,6 +2,62 @@
 
 # Notes de version
 
+## Bêta 6 / Version 0.6
+
+Prévu le 29/08/2023
+
+### Résumé
+
+- NOUVEAU : Prise en charge des vignobles, des vergers et des rangées d'arbre
+- NOUVEAU : Remplissage des zones par défaut
+- CORRIGÉ : les bruits de pas n'étaient pas audibles sur les cartes traitées avec le générateur de PBO intégré
+- CORRIGÉ : la profondeur de l'océan était décalée d'environ 450 m au nord-est.
+- CORRIGÉ : le remplissage de certaines zones ne s'arrêtait jamais
+- AJUSTÉ : L'exportation/importation depuis Eden se fait désormais en plusieurs parties si la taille dépasse les limites d'Arma 3.
+- AJUSTÉ : l'utilisation de la mémoire a été considérablement réduite lors du remplissage de grandes zones
+
+### Vignobles
+
+Les vignobles sont collectées à partir des données d'OpenStreetMap. Dans le style de carte, vous pouvez spécifier les rangées des lignes à l'aide de compositions ou d'objets individuals.
+
+Aperçu avec le style de carte intégré CentralEurope :
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/d0d2c7b0-80a0-4864-a6d1-0b3091682b9f)
+
+### Vergers
+
+Les superficies des vergers sont collectées à partir des données OpenStreetMap :
+- Les grandes zones sont générées avec des rangées d'arbres
+- Les zones les plus petite sont générées avec des arbres placés au hasard
+
+Aperçu avec le style de carte intégré CentralEurope :
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/aaede1af-2efe-4d89-a872-15ee9f984db3)
+
+### Rangées d'arbre
+
+Les rangées d'arbres sont également collectées à partir d'OpenStreetMap et générées avec des rangées d'arbres.
+
+### Zones par défaut
+
+Le studio permettait de spécifier des objets pour remplir les zones par défaut, mais elles n'étaint pas été utilisées. Les objets sont désormais utilisés pour remplir les zones « vides ».
+
+Me style de carte intégré CentralEurope n’inclut pas les zones par défaut. Vous devez créer votre propre style de carte pour utiliser cette fonctionnalité.
+
+### Prise en charge de très grandes zones
+
+Les correctifs inclus dans cette version vous permettent de générer de grandes cartes avec de nombreux objets avec des besoins en mémoire inférieurs. Quoi qu'il en soit, les délais de traitement restent très longs (plusieurs heures).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a50a1a41-0b65-4e79-a626-2e5b4b5eda03)
+
+### Exportation/importation Eden en plusieurs parties
+
+Arma 3 limite à 10 Mo la taille des chaines de caractère. La fonction d'exportation précédente pouvait dépasser cette limite et rendre le processus d'exportation/importation impossible.
+
+La taille de l'exportation a été optimisée pour être beaucoup plus petite et elle est automatiquement divisée en plusieurs parties si la taille dépasse les limites d'Arma 3.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/02ed5db4-ee24-4063-a4a4-ff8282a86199)
+
 ## Beta 5 / Version 0.5 
 
 Disponible depuis le 15/08/2023
