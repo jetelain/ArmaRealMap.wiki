@@ -8,8 +8,8 @@ Planned on 2023-08-29
 
 ### Summary
 
-- NEW: Support for Vineyards, Orchards and Tee rows
-- NEW: Default areas filling
+- NEW: Support for Vineyards, Orchards and tree rows
+- NEW: Filling of default areas 
 - FIXED: Footsteps where not audible on maps processed with builtin PBO generator
 - FIXED: Ocean depth was shifted around 450m north-east
 - FIXED: Some areas filling was never ending
@@ -27,20 +27,20 @@ Preview with CentralEurope builtin asset configuration:
 ### Orchards 
 
 Orchards areas are collected from OpenStreetMap data:
-- Large areas will be generated with tree rows
-- Smaller area will be generated with randomly placed trees
+- Large areas are generated with rows of trees
+- Smaller area are generated with randomly placed trees
 
 Preview with CentralEurope builtin asset configuration:
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/aaede1af-2efe-4d89-a872-15ee9f984db3)
 
-### Tee rows
+### Tree rows
 
 Tree rows are also collected from OpenStreetMap, and generated with tree rows.
 
 ### Default areas
 
-The studio use to allow you to specify default areas filling objects, but they were not used. Objects are now used to fill "blank" areas.
+The studio allowed to specify default areas filling objects, but they were not used. Objects are now used to fill "blank" areas.
 
 The CentralEurope asset configuration does not includes default areas. You have to create your own asset configuration to use that feature.
 
