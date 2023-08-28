@@ -4,7 +4,7 @@
 
 ## Bêta 6 / Version 0.6
 
-Prévu le 29/08/2023
+Disponible depuis le 28/08/2023
 
 ### Résumé
 
