@@ -4,7 +4,7 @@
 
 ## Beta 6 / Version 0.6
 
-Planned on 2023-08-29
+Available since 2023-08-28
 
 ### Summary
 
