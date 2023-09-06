@@ -1,6 +1,6 @@
 # OpenStreetMap Supported Tags
 
-GameRealisticMap uses a simplified model from OSM data. 
+GameRealisticMap uses a simplified data model built from OSM data. 
 
 This document list all supported OSM data tags and their simplification in GameRealisticMap .
 
@@ -31,9 +31,27 @@ This document list all supported OSM data tags and their simplification in GameR
 
 ## Individual trees and tree rows
 
+![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Only these elements mapped as nodes are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `natural=tree`             | Individual tree |
+
+![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `natural=tree_row`             | Tree row |
+
 ## Barriers : fences, hedges, walls
 
 ![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `barrier=wall`             | Wall |
+| ? | `barrier=fence`             | Fence |
+| ? | `barrier=hedge`             | Hedge |
 
 ## Buildings and assimilated
 
@@ -71,7 +89,14 @@ This document list all supported OSM data tags and their simplification in GameR
 
 Urban areas are used for specific ground texture, filling elements, and default building type.
 
-
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation (default building type) |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `landuse=industrial`             | Industrial |
+| ? | `landuse=commercial`             | Commercial|
+| ? | `landuse=residential`             | Residential |
+| ? | `landuse=retail`             | Retail |
+| ? | `landuse=military`             | Military |
+| ? | `landuse=farmyard`             | Agricultural |
 
 ## Roads
 
@@ -128,3 +153,19 @@ Urban areas are used for specific ground texture, filling elements, and default 
 | ? | `highway=street_lamp` (Beta 7) [1]                   | Street Lamp |
 
 [1] Street lamps mapped are preferred, even if procedural street lamps is enabled.
+
+## Railways
+
+![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `railway=rail`             | Railway |
+| ? | `railway=disused` (Beta 7)             | Railway |
+
+![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Only these elements mapped as nodes are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `railway=level_crossing`             | Railway crossing with a road |
+
