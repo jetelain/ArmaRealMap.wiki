@@ -12,8 +12,8 @@ This document list all supported OSM data tags and their simplification in GameR
 |------------------|-----------------------------------------------|--------------------|
 | Vineyard         | `landuse=vineyard`                            | Vineyard  |
 | Orchard          | `landuse=orchard`                             | Orchard   |
-| Farmland         | `landuse=farmland` but not with `crop=grass`  | Farmland  |
-| Farmland (grass) | `landuse=farmland` and `crop=grass`           | Meadow    |
+| Farmland (grass) | `landuse=farmland` `crop=grass`               | Meadow    |
+| Farmland         | `landuse=farmland` (others)                   | Farmland  |
 | Meadow           | `landuse=meadow`                              | Meadow    |
 | Meadow           | `natural=meadow`                              | Meadow    |
 | Grassland        | `natural=grassland`                           | Meadow    |
