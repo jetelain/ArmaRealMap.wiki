@@ -29,11 +29,41 @@ This document list all supported OSM data tags and their simplification in GameR
 | Pond             | `water=pond`                                  | Lake      |
 | Water            | `natural=water`                               | Lake      |
 
+## Individual trees and tree rows
+
+## Barriers : fences, hedges, walls
+
+![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
+
 ## Buildings and assimilated
 
 ![Area](https://wiki.openstreetmap.org/w/images/thumb/e/e6/Osm_element_area.svg/30px-Osm_element_area.svg.png) Only these elements mapped as areas.
 
 ![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Beta 7 will add support for those elements mapped as node.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `shelter_type=public_transport`             | Bus Stop Shelter |
+| ? | `building=*` `tower:type=communication`     | Radio Tower |
+| ? | `building=church`                           | Church |
+| ? | `building=hut`                              | Hut |
+| ? | `building=shed` `public_transport=platform` | Bus Stop Shelter |
+| ? | `building=shed` (others)                    | Shed |
+| ? | `building=commercial`                       | Commercial |
+| ? | `building=retail`                           | Retail |
+| ? | `building=farm_auxiliary`                   | Agricultural |
+| ? | `building=barn`                             | Agricultural |
+| ? | `building=owshed`                           | Agricultural |
+| ? | `building=water_tower`                      | Water Tower |
+| ? | `building=garage`                           | Individual Garage |
+| ? | `building=house` (Beta 7)                   | Residential |
+| ? | `building=detached` (Beta 7)                | Residential |
+| ? | `building=semidetached_house` (Beta 7)      | Residential |
+| ? | `building=farm` (Beta 7)                    | Residential |
+| ? | `building=*` `historic=fort`                | Historical Fort |
+| ? | `building=*` `brand=*`                      | Retail |
+| ? | `man_made=lighthouse` (Beta 7)              | Lighthouse |
+| ? | `man_made=water_tower` (Beta 7)             | Water Tower |
 
 ## Urban areas
 
@@ -49,26 +79,26 @@ Urban areas are used for specific ground texture, filling elements, and default 
 
 | iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
 |------------------|-----------------------------------------------|--------------------|
-| ? | `highway=motorway`                            | Two Lanes Motorway |
-| ? | `highway=primary`                            | Two Lanes Primary Road |
-| ? | `highway=primary_link`                            | Two Lanes Primary Road |
-| ? | `highway=trunk`                            | Two Lanes Primary Road |
-| ? | `highway=trunk_link`                            | Two Lanes Primary Road |
-| ? | `highway=motorway_link`                            | Two Lanes Primary Road |
-| ? | `highway=secondary`                            | Two Lanes Secondary Road |
-| ? | `highway=seconday_link`                            | Two Lanes Secondary Road |
-| ? | `highway=tertiary`                            | Two Lanes Secondary Road |
-| ? | `highway=tertiary_link`                            | Two Lanes Secondary Road |
-| ? | `highway=road`                            | Two Lanes Secondary Road |
-| ? | `highway=living_street`                            | Two Lanes Urban Road |
-| ? | `highway=residential`                            | Two Lanes Urban Road |
-| ? | `highway=unclassified`                            | Two Lanes Urban Road |
-| ? | `highway=service` [1]                          | One Lane Urban Road |
-| ? | `highway=footway` [2]                          | Urban footway |
-| ? | `highway=track`                          | Path road |
-| ? | `highway=pedestrian` `surface=asphalt`                         | Urban footway |
-| ? | `highway=pedestrian` `surface=paved`                         | Urban footway |
-| ? | `highway=pedestrian` (others)                          | Trail |
+| ? | `highway=motorway`                      | Two Lanes Motorway |
+| ? | `highway=primary`                       | Two Lanes Primary Road |
+| ? | `highway=primary_link`                  | Two Lanes Primary Road |
+| ? | `highway=trunk`                         | Two Lanes Primary Road |
+| ? | `highway=trunk_link`                    | Two Lanes Primary Road |
+| ? | `highway=motorway_link`                 | Two Lanes Primary Road |
+| ? | `highway=secondary`                     | Two Lanes Secondary Road |
+| ? | `highway=seconday_link`                 | Two Lanes Secondary Road |
+| ? | `highway=tertiary`                      | Two Lanes Secondary Road |
+| ? | `highway=tertiary_link`                 | Two Lanes Secondary Road |
+| ? | `highway=road`                          | Two Lanes Secondary Road |
+| ? | `highway=living_street`                 | Two Lanes Urban Road |
+| ? | `highway=residential`                   | Two Lanes Urban Road |
+| ? | `highway=unclassified`                  | Two Lanes Urban Road |
+| ? | `highway=service` [1]                   | One Lane Urban Road |
+| ? | `highway=footway` [2]                   | Urban footway |
+| ? | `highway=track`                         | Path road |
+| ? | `highway=pedestrian` `surface=asphalt`  | Urban footway |
+| ? | `highway=pedestrian` `surface=paved`    | Urban footway |
+| ? | `highway=pedestrian` (others)           | Trail |
 
 [1] For optimization purpose, some service roads are ignored :
 - `access=private` are ignored
@@ -76,6 +106,25 @@ Urban areas are used for specific ground texture, filling elements, and default 
 
 [2] Sidewalks and crossing are ignored, they are always procedural to ease adjusting to in-game road size
 
-## Misc objects
+## Objects
 
 ![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Only these elements mapped as nodes are detected.
+
+| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
+|------------------|-----------------------------------------------|--------------------|
+| ? | `amenity=bench`                                      | Bench |
+| ? | `amenity=waste_basket`                               | Basket |
+| ? | `amenity=post_box`                                   | PostBox |
+| ? | `amenity=recycling` `recycling_type=container`       | Recycling Container |
+| ? | `man_made=water_well`                                | Water Well |
+| ? | `man_made=flagpole` (Beta 7)                         | Flagpole |
+| ? | `leisure=picnic_table`                               | Picnic Table |
+| ? | `emergency=fire_hydrant` `fire_hydrant:type=pillar`  | Fire Hydrant |
+| ? | `information=board`                                  | Information Board |
+| ? | `historic=wayside_cross`                             | Wayside Cross  |
+| ? | `historic=memorial` `memorial=statue`                | Statue |
+| ? | `historic=memorial` `memorial=war_memorial`          | War Memorial |
+| ? | `artwork_type=sculpture`                             | Sculpture |
+| ? | `highway=street_lamp` (Beta 7) [1]                   | Street Lamp |
+
+[1] Street lamps mapped are preferred, even if procedural street lamps is enabled.
