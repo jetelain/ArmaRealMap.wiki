@@ -33,15 +33,15 @@ This document list all supported OSM data tags and their simplification in GameR
 
 ![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Only these elements mapped as nodes are detected.
 
-| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
-|------------------|-----------------------------------------------|--------------------|
-| ? | `natural=tree`             | Individual tree |
+| iD Title (en-US) | Detected OSM Tags          | GRM interpretation |
+|------------------|----------------------------|--------------------|
+| Tree             | `natural=tree`             | Individual tree |
 
 ![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
 
-| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
-|------------------|-----------------------------------------------|--------------------|
-| ? | `natural=tree_row`             | Tree row |
+| iD Title (en-US) | Detected OSM Tags          | GRM interpretation |
+|------------------|----------------------------|--------------------|
+| Tree Row         | `natural=tree_row`         | Tree row |
 
 ## Barriers : fences, hedges, walls
 
@@ -49,9 +49,9 @@ This document list all supported OSM data tags and their simplification in GameR
 
 | iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
 |------------------|-----------------------------------------------|--------------------|
-| ? | `barrier=wall`             | Wall |
-| ? | `barrier=fence`             | Fence |
-| ? | `barrier=hedge`             | Hedge |
+| Wall             | `barrier=wall`                                | Wall               |
+| Fence            | `barrier=fence`                               | Fence              |
+| Hedge            | `barrier=hedge`                               | Hedge              |
 
 ## Buildings and assimilated
 
@@ -61,7 +61,7 @@ This document list all supported OSM data tags and their simplification in GameR
 
 | iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
 |------------------|-----------------------------------------------|--------------------|
-| ? | `shelter_type=public_transport`             | Bus Stop Shelter |
+| ? | `building=*` `shelter_type=public_transport`  | Bus Stop Shelter |
 | ? | `building=*` `tower:type=communication`     | Radio Tower |
 | ? | `building=church`                           | Church |
 | ? | `building=hut`                              | Hut |
@@ -89,14 +89,14 @@ This document list all supported OSM data tags and their simplification in GameR
 
 Urban areas are used for specific ground texture, filling elements, and default building type.
 
-| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation (default building type) |
-|------------------|-----------------------------------------------|--------------------|
-| ? | `landuse=industrial`             | Industrial |
-| ? | `landuse=commercial`             | Commercial|
-| ? | `landuse=residential`             | Residential |
-| ? | `landuse=retail`             | Retail |
-| ? | `landuse=military`             | Military |
-| ? | `landuse=farmyard`             | Agricultural |
+| iD Title (en-US) | Detected OSM Tags      | GRM interpretation (default building type) |
+|------------------|------------------------|--------------------|
+| Industrial Area  | `landuse=industrial`   | Industrial |
+| Commercial Area  | `landuse=commercial`   | Commercial|
+| Residential Area | `landuse=residential`  | Residential |
+| Retail Area      | `landuse=retail`       | Retail |
+| Military Area    | `landuse=military`     | Military |
+| Farmyard         | `landuse=farmyard`     | Agricultural |
 
 ## Roads
 
@@ -158,14 +158,14 @@ Urban areas are used for specific ground texture, filling elements, and default 
 
 ![Way](https://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/30px-Osm_element_way.svg.png) Only these elements mapped as paths are detected.
 
-| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
-|------------------|-----------------------------------------------|--------------------|
-| ? | `railway=rail`             | Railway |
-| ? | `railway=disused` (Beta 7)             | Railway |
+| iD Title (en-US) | Detected OSM Tags           | GRM interpretation |
+|------------------|-----------------------------|--------------------|
+| Train Track      | `railway=rail`              | Railway |
+| Disused Railway  | `railway=disused` (Beta 7)  | Railway |
 
 ![Node](https://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/30px-Osm_element_node.svg.png) Only these elements mapped as nodes are detected.
 
-| iD Title (en-US) | Detected OSM Tags                             | GRM interpretation |
-|------------------|-----------------------------------------------|--------------------|
-| ? | `railway=level_crossing`             | Railway crossing with a road |
+| iD Title (en-US)      | Detected OSM Tags         | GRM interpretation |
+|-----------------------|---------------------------|--------------------|
+| Railway-Road Crossing | `railway=level_crossing`  | Railway crossing with a road |
 
