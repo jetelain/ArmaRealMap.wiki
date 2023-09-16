@@ -23,30 +23,49 @@ Planned on 2029-09-19
 - TWEAKED: Buildings tagged as houses in OpenStreetMap are now always residential buildings
 - TWEAKED: Small bridges are now ignored as they can't be correctly generated
 
-### Street lights and sidewalks
+### Streetlights and sidewalks
+
+Streetlights are now generated. OpenStreetMap data is completed by a procedural generator, as most streetlights are not mapped. Procedural generator settings are available on each road type in the asset configuration.
+
+Sidewalks are also generated, but does not rely on OpenStreetMap data. It uses a specific procedural generator. Its settings are available on each road type in the asset configuration. 
+
+Warning: This sidewalks gives mixed results, you might prefer disable it by changing the setting on each rod type, or removing the sidewalk asset. This will be reworked in a future release.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ee7bec33-a9f4-4416-98e1-3bdcdb5090c5)
 
-
-
 ### New buildings and objects
 
-| Lighthouse | Flagpole |
-|------------|----------|
-| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) |
+| Lighthouse | Flagpole | Water tower |
+|------------|----------|-------------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) | TODO |
 
 ### Integrated preview
 
-![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/b93ff337-dee6-449d-aa81-1031ff573e14)
+Interpreted data from OpenStreetMap can now be previewed in a built-in tool. This allows to pick specific layers and avoid the compute time of other layers.
 
+Warning: Contour lines can be really long to compute.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/b93ff337-dee6-449d-aa81-1031ff573e14)
 
 ### Default filling
 
+You can now specify objects to use to fill urban areas, to make those areas more lively.
+
 ### Import Terrain Builder text files
+
+The map editor allows you yo import objects from Terrain Builder format text files. This allows you to use tools like [Plopper](https://steamcommunity.com/sharedfiles/filedetails/?id=1687651646).
 
 ### Import/Export satellite image and texture mask
 
+The map editor also allows you to export and import satellite image and texture mask. This allows you to rework those images with an external tool such as [Paint.Net](https://www.getpaint.net/), [Gimp](https://www.gimp.org/) or Photoshop.
+
 ### Tagging system
+
+Elements from the "Objects" category are the first to benefit from the tagging system. This system allows you to add conditions on where an object should be used.
+
+This system will be progressively made available on all elements in future releases.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/d8dd2f2e-7c13-41e5-b50e-e8b71bb88523)
 
 ## Beta 6 / Version 0.6
 
