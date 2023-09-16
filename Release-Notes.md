@@ -2,6 +2,43 @@
 
 # Release Notes
 
+## Beta 7 / Version 0.7
+
+Planned on 2029-09-19
+
+### Summary
+
+- NEW: Support for street lights
+- NEW: Support for sidewalks
+- NEW: Support for flagpole
+- NEW: Support for lighthouses
+- NEW: Support for "non building" water towers
+- NEW: Studio integrated preview of interpreted OpenStreetMap data
+- NEW: Integrate objects into map from a TerrainBuilder text file
+- NEW: Export/import satellite image and texture mask to edit them
+- NEW: Default filling option for urban areas
+- NEW: Some objects can now have tags to create conditions on where they should be used
+- FIXED: Roads indexing was incorrect leading to misc issues like building largely overlapping roads
+- FIXED: Ocean boundary resolution was sometime incorrect, leading to "under-water" maps
+- TWEAKED: Buildings tagged as houses in OpenStreetMap are now always residential buildings
+- TWEAKED: Really small bridges are now ignored as they can't be correctly generated
+
+### Street lights
+
+### Sidewalks
+
+### New buildings and objects
+
+### Integrated preview
+
+### Default filling
+
+### Import Terrain Builder text files
+
+### Import/Export satellite image and texture mask
+
+### Tagging system
+
 ## Beta 6 / Version 0.6
 
 Available since 2023-08-28
