@@ -29,7 +29,7 @@ Streetlights are now generated. OpenStreetMap data is completed by a procedural 
 
 Sidewalks are also generated, but does not rely on OpenStreetMap data. It uses a specific procedural generator. Its settings are available on each road type in the asset configuration. 
 
-Warning: This sidewalks gives mixed results, you might prefer disable it by changing the setting on each rod type, or removing the sidewalk asset. This will be reworked in a future release.
+Warning: This sidewalks gives mixed results, you might prefer disable it by changing the setting on each road type, or removing the sidewalk asset. This will be reworked in a future release.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ee7bec33-a9f4-4416-98e1-3bdcdb5090c5)
 
@@ -37,11 +37,13 @@ Warning: This sidewalks gives mixed results, you might prefer disable it by chan
 
 | Lighthouse | Flagpole | Water tower |
 |------------|----------|-------------|
-| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) | TODO |
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/fe0178b8-ce38-4cdf-bf27-60f202ed3a7a) |
 
 ### Integrated preview
 
 Interpreted data from OpenStreetMap can now be previewed in a built-in tool. This allows to pick specific layers and avoid the compute time of other layers.
+
+It gives you a quick access to the viewed area on OpenStreetMap.org to check source data and eventually fix it.
 
 Warning: Contour lines can be really long to compute.
 
