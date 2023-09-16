@@ -8,28 +8,37 @@ Planned on 2029-09-19
 
 ### Summary
 
-- NEW: Support for street lights
+- NEW: Support for streetlights
 - NEW: Support for sidewalks
 - NEW: Support for flagpole
 - NEW: Support for lighthouses
-- NEW: Support for "non building" water towers
+- NEW: Support for "non-building" water towers
 - NEW: Studio integrated preview of interpreted OpenStreetMap data
 - NEW: Integrate objects into map from a TerrainBuilder text file
 - NEW: Export/import satellite image and texture mask to edit them
 - NEW: Default filling option for urban areas
 - NEW: Some objects can now have tags to create conditions on where they should be used
-- FIXED: Roads indexing was incorrect leading to misc issues like building largely overlapping roads
+- FIXED: Road’s indexing was incorrect leading to misc. issues like building largely overlapping roads
 - FIXED: Ocean boundary resolution was sometime incorrect, leading to "under-water" maps
 - TWEAKED: Buildings tagged as houses in OpenStreetMap are now always residential buildings
-- TWEAKED: Really small bridges are now ignored as they can't be correctly generated
+- TWEAKED: Small bridges are now ignored as they can't be correctly generated
 
-### Street lights
+### Street lights and sidewalks
 
-### Sidewalks
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ee7bec33-a9f4-4416-98e1-3bdcdb5090c5)
+
+
 
 ### New buildings and objects
 
+| Lighthouse | Flagpole |
+|------------|----------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) |
+
 ### Integrated preview
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/b93ff337-dee6-449d-aa81-1031ff573e14)
+
 
 ### Default filling
 
