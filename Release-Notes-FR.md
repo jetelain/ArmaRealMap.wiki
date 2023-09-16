@@ -2,6 +2,73 @@
 
 # Notes de version
 
+## Bêta 7 / Version 0.7
+
+Prévue pour le 19/09/2023.
+
+### Résumé
+
+- NOUVEAU : Prise en charge des lampadaires
+- NOUVEAU : Support pour trottoirs
+- NOUVEAU : Support pour mât de drapeau
+- NOUVEAU : Prise en charge des phares
+- NOUVEAU : Prise en charge des châteaux d'eau « non-bâtiment »
+- NOUVEAU : Aperçu intégré au Studio des données OpenStreetMap interprétées
+- NOUVEAU : Intégrez des objets dans la carte à partir d'un fichier texte TerrainBuilder
+- NOUVEAU : Exporter/importer l’image satellite et le masque de texture pour les éditer
+- NOUVEAU : Option de remplissage par défaut pour les zones urbaines
+- NOUVEAU : Certains objets peuvent désormais avoir des étiquettes pour créer des conditions sur l'endroit où ils doivent être utilisés
+- CORRIGÉ : L'indexation des routes était incorrecte, entraînant divers problèmes comme des bâtiments qui chevauchent largement une route
+- CORRIGÉ : La résolution des limites de l'océan était parfois incorrecte, conduisant à des cartes "sous-marines"
+- AJUSTÉ : les bâtiments marqués comme maisons dans OpenStreetMap sont désormais toujours des bâtiments résidentiels
+- AJUSTÉ : les petits ponts sont désormais ignorés car ils ne peuvent pas être générés correctement
+
+### Lampadaires et trottoirs
+
+Les lampadaires sont désormais générés. Les données OpenStreetMap sont complétées par un générateur procédural, car la plupart des lampadaires ne sont pas cartographiés. Les paramètres du générateur procédural sont disponibles sur chaque type de route dans la configuration des actifs.
+
+Des trottoirs sont également générés, mais ne reposent pas sur les données OpenStreetMap. Ils utilisent un générateur procédural spécifique. Ses paramètres sont disponibles sur chaque type de route dans la configuration des actifs.
+
+Attention : Les trottoirs donnent des résultats mitigés, vous préférerez peut-être les désactiver en modifiant le paramètre sur chaque type de route, ou en supprimant l'objet trottoir. Cela sera retravaillé dans une prochaine version.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ee7bec33-a9f4-4416-98e1-3bdcdb5090c5)
+
+### Nouveaux bâtiments et objets
+
+| Phare | Mât de drapeau | Château d'eau |
+|------------|----------|-------------|
+| ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e4146701-24e2-48d8-8c5e-99c6e3ec1563) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/958a2c08-c177-491e-811e-3b6f9a19d95d) | ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/fe0178b8-ce38-4cdf-bf27-60f202ed3a7a) |
+
+### Aperçu intégré
+
+Les données interprétées d'OpenStreetMap peuvent désormais être prévisualisées dans un outil intégré. Cela permet de sélectionner des calques spécifiques et d'éviter le temps de calcul des autres calques.
+
+Il vous donne un accès rapide à la zone visualisée sur OpenStreetMap.org pour vérifier les données sources et éventuellement les corriger.
+
+Attention : les courbes de niveau peuvent être très longues à calculer.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/b93ff337-dee6-449d-aa81-1031ff573e14)
+
+### Remplissage par défaut
+
+Vous pouvez désormais spécifier des objets à utiliser pour remplir les zones urbaines, afin de rendre ces zones plus vivantes.
+
+### Importer des fichiers texte Terrain Builder
+
+L'éditeur de cartes vous permet d'importer des objets à partir de fichiers texte au format Terrain Builder. Cela vous permet d'utiliser des outils comme [Plopper](https://steamcommunity.com/sharedfiles/filedetails/?id=1687651646).
+
+### Importer/Exporter une image satellite et un masque de texture
+
+L'éditeur de carte vous permet également d'exporter et d'importer des images satellite et des masques de texture. Cela vous permet de retravailler ces images avec un outil externe tel que [Paint.Net](https://www.getpaint.net/), [Gimp](https://www.gimp.org/) ou Photoshop.
+
+### Système d'étiquette
+
+Les éléments de la catégorie « Objets » sont les premiers à bénéficier du système d'étiquette. Ce système vous permet d'ajouter des conditions sur l'endroit où un objet peut être utilisé.
+
+Ce système sera progressivement rendu disponible sur tous les éléments dans les prochaines versions.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/d8dd2f2e-7c13-41e5-b50e-e8b71bb88523)
+
 ## Bêta 6 / Version 0.6
 
 Disponible depuis le 28/08/2023
