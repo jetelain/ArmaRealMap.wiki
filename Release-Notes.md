@@ -63,7 +63,7 @@ The map editor also allows you to export and import satellite image and texture 
 
 ### Tagging system
 
-Elements from the "Objects" category are the first to benefit from the tagging system. This system allows you to add conditions on where an object should be used.
+Elements from the "Objects" category are the first to benefit from the tagging system. This system allows you to add conditions on where an object can be used.
 
 This system will be progressively made available on all elements in future releases.
 
