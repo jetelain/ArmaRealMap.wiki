@@ -29,7 +29,7 @@ Streetlights are now generated. OpenStreetMap data is completed by a procedural 
 
 Sidewalks are also generated, but does not rely on OpenStreetMap data. It uses a specific procedural generator. Its settings are available on each road type in the asset configuration. 
 
-Warning: This sidewalks gives mixed results, you might prefer disable it by changing the setting on each road type, or removing the sidewalk asset. This will be reworked in a future release.
+Warning: The sidewalks gives mixed results, you might prefer disable it by changing the setting on each road type, or removing the sidewalk asset. This will be reworked in a future release.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/ee7bec33-a9f4-4416-98e1-3bdcdb5090c5)
 
