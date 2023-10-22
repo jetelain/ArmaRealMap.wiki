@@ -21,15 +21,39 @@ Planned on 2029-10-24
 
 ### Tagging support on variations, seeds, and filling objects
 
+You can now add conditions on variations (filling, edged, fences, walls). Available tags are quite limited but will be extended in future versions.
+
+Please note that conditions is evaluated on each variations, all variations that matches can be used based on specified probabilities. If two variations are designed to be exclusive, you have to exclusive conditions on them. For exemple one with `IsMilitary` and the other one with `!IsMilitary`.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/1f43db87-3454-402c-a46b-c970dafecf78)
+
+You can also add conditions on seeds and objects within filling variations.
 
 ### Glacier and scree grounds
 
+Areas that are mapped as Glacier and Scree have now a specific ground texture. Scree allows also to have specific filling objects.
 
 ### ACE3 Weather settings
 
+Generated maps now includes data required by [ACE3 Weather](https://ace3.acemod.org/wiki/feature/weather) module to generate realistic weather (Temperature, humidity and wind).
+
+Data is based on statistics on ERA5 data from years 2010 to 2020.
+
+This feature is available as a standalone service on https://arm.pmad.net/AceWeather
+
+Existing maps, must edit their config.cpp file to benefit from this change as this file is never overwritten. You have to add `#include"ace-weather.hpp"` just after `#include"mapinfos.hpp"`
 
 ### Wind turbines
 
+Mapped Wind turbines are now generated. They are oriented according to dominant wind (based on statistics on ERA5 data from years 2010 to 2020).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e6be344d-cc7b-4866-80ae-802956a698d5)
+
+### Out of bounds procedural generation
+
+Generated configuration now includes procedural terrain generation (feature introduced by Arma 3 v2.04). This avoids full flat terrain around the map.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/760ef785-a09a-4c4e-adca-ea8c78104225)
 
 ## Beta 7 / Version 0.7
 
