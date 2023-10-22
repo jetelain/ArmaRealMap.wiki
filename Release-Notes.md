@@ -2,9 +2,38 @@
 
 # Release Notes
 
+## Beta 8 / Version 0.8
+
+Planned on 2029-10-24
+
+### Summary
+
+- NEW: Tagging support on variations, seeds, and filling objects
+- NEW: Support for glacier and scree grounds
+- NEW: ACE3 Weather settings
+- NEW: Configuration of out of bounds procedural generation 
+- NEW: Randomization of procedural street lights distance
+- NEW: Support for wind turbines
+- FIXED: Empty variations and seeds are ignored to balance probabilities when saving an asset configuration. This avoid the "Sum of probability must be 1" error.
+- FIXED: Hemisphere of generated map was reverted. For northern hemisphere map sun was appearing at North, and daylight duration was incorrect.
+- FIXED: Dark theme
+- TWEAKED: Street lights are no more generated within ocean (with CentralEurope preset)
+
+### Tagging support on variations, seeds, and filling objects
+
+
+### Glacier and scree grounds
+
+
+### ACE3 Weather settings
+
+
+### Wind turbines
+
+
 ## Beta 7 / Version 0.7
 
-Planned on 2029-09-19
+Available since 2029-09-18
 
 ### Summary
 
