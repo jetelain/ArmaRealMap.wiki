@@ -2,6 +2,24 @@
 
 # Notes de version
 
+## Bêta 8 / Version 0.8
+
+Prévue pour le 24/10/2023.
+
+### Résumé
+
+- NOUVEAU : Prise en charge des étiquettes sur les variations, les graines et les objets de remplissage
+- NOUVEAU : Support pour terrains des glaciers et des éboulis
+- NOUVEAU : Paramètres météo ACE3
+- NOUVEAU : Configuration de la génération procédurale hors limites
+- NOUVEAU : Randomisation de la distance des lampadaires procéduraux
+- NOUVEAU : Support pour les éoliennes
+- CORRIGÉ : Les variations vides et les graines vies sont ignorées pour équilibrer les probabilités lors de l'enregistrement d'une configuration. Cela évite l'erreur « La somme des probabilités doit être égale à 1 ».
+- CORRIGÉ : l'hémisphère de la carte générée était inversé. Pour une carte de l'hémisphère nord, le soleil apparaissait au nord et la durée de la lumière du jour était incorrecte.
+- CORRIGÉ : Thème sombre
+- AJUSTÉ : les lampadaires ne sont plus générés dans l'océan (avec le préréglage CentralEurope)
+
+
 ## Bêta 7 / Version 0.7
 
 Prévue pour le 19/09/2023.
