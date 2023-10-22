@@ -19,6 +19,41 @@ Prévue pour le 24/10/2023.
 - CORRIGÉ : Thème sombre
 - AJUSTÉ : les lampadaires ne sont plus générés dans l'océan (avec le préréglage CentralEurope)
 
+### Prise en charge du marquage sur les variations, les graines et les objets de remplissage
+
+Vous pouvez désormais ajouter des conditions sur les variantes (remplissage, bordures, clôtures, murs). Les balises disponibles sont assez limitées mais seront étendues dans les prochaines versions.
+
+Veuillez noter que les conditions sont évaluées pour chaque variante, toutes les variantes qui correspondent peuvent être utilisées en fonction de probabilités spécifiées. Si deux variantes sont conçues pour être exclusives, vous devez imposer des conditions exclusives sur celles-ci. Par exemple une avec `IsMilitary` et l'autre avec `!IsMilitary`.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/1f43db87-3454-402c-a46b-c970dafecf78)
+
+Vous pouvez également ajouter des conditions sur les graines et les objets dans les variantes de remplissage.
+
+### Terrain de glaciers et d'éboulis
+
+Les zones cartographiées comme Glacier et Éboulis ont désormais une texture de sol spécifique. Les éboulis permettent également d'avoir des objets de remplissage spécifiques.
+
+### Paramètres météo ACE3
+
+Les cartes générées incluent désormais les données requises par le module [ACE3 Weather](https://ace3.acemod.org/wiki/feature/weather) pour générer une météo réaliste (température, humidité et vent).
+
+Les données sont basées sur les statistiques sur les données ERA5 des années 2010 à 2020.
+
+Cette fonctionnalité est disponible en tant que service autonome sur https://arm.pmad.net/AceWeather
+
+Les cartes existantes doivent modifier leur fichier config.cpp pour bénéficier de ce changement car ce fichier n'est jamais écrasé. Vous devez ajouter `#include"ace-weather.hpp"` juste après `#include"mapinfos.hpp"`
+
+### Éoliennes
+
+Les éoliennes cartographiées sont désormais générées. Ils sont orientés en fonction du vent dominant (sur la base des statistiques sur les données ERA5 des années 2010 à 2020).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e6be344d-cc7b-4866-80ae-802956a698d5)
+
+### Génération procédurale hors limites
+
+La configuration générée inclut désormais la génération procédurale de terrain (fonctionnalité introduite par Arma 3 v2.04). Cela évite un terrain complètement plat autour de la carte.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/760ef785-a09a-4c4e-adca-ea8c78104225)
 
 ## Bêta 7 / Version 0.7
 
