@@ -2,9 +2,31 @@
 
 # Release Notes
 
+## Beta 9 / Version 0.9
+
+Planned on 2023-11-28
+
+### Summary
+
+- NEW: Road editor for Arma 3 map files
+- NEW: 3D Preview in asset browser
+- NEW: Mass edit operation on objects of an Arma 3 map file
+- NEW: Import/Export elevation grid of an Arma 3 map file
+- FIXED: Opening an Arma 3 map file after a binarize related crash now restore config allowing further edit.
+- TWEAKED: Scrolling in preview map now use the right button of the mouse
+
+### Road editor for Arma 3 map file 
+
+### 3D Preview in asset browser
+
+### Mass edit operation on objects of an Arma 3 map file
+
+### Import/Export elevation of an Arma 3 map file
+
+
 ## Beta 8 / Version 0.8
 
-Planned on 2029-10-24
+Available since 2029-10-24
 
 ### Summary
 
