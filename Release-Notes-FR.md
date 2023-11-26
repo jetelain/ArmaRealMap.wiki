@@ -2,9 +2,30 @@
 
 # Notes de version
 
+## Bêta 9 / Version 0.9
+
+Prévue pour le 28/11/2023
+
+### Résumé
+
+- NOUVEAU : Éditeur de routes pour les fichiers de carte Arma 3
+- NOUVEAU : Aperçu 3D dans le navigateur d'actifs
+- NOUVEAU : Opération d'édition en masse sur les objets d'un fichier de carte Arma 3
+- NOUVEAU : Importer/Exporter le dénivelé d'un fichier de carte Arma 3
+- CORRIGÉ : L'ouverture d'un fichier de carte Arma 3 après un crash lié à la binarisation restaure désormais la configuration, permettant des modifications ultérieures.
+- AJUSTÉ : Le défilement dans la carte d'aperçu utilise désormais le bouton droit de la souris
+
+### Éditeur de routes pour les fichiers de carte Arma 3
+
+### Aperçu 3D dans le navigateur d'actifs
+
+### Opération d'édition en masse sur les objets d'un fichier de carte Arma 3
+
+### Importer/Exporter le dénivelé d'un fichier de carte Arma 3
+
 ## Bêta 8 / Version 0.8
 
-Prévue pour le 24/10/2023.
+Disponible depuis le 24/10/2023.
 
 ### Résumé
 
@@ -57,7 +78,7 @@ La configuration générée inclut désormais la génération procédurale de te
 
 ## Bêta 7 / Version 0.7
 
-Prévue pour le 19/09/2023.
+Disponible depuis le 19/09/2023.
 
 ### Résumé
 
