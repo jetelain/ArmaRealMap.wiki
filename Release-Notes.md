@@ -17,12 +17,59 @@ Planned on 2023-11-28
 
 ### Road editor for Arma 3 map file 
 
+The first feature to integrate the map editor is the modification of the roads of an Arma 3 map. The editor will become a full featured map editor in the future. The editing process will not be limited to Arma 3 maps, but will allow also to edit OSM interpreted data.
+
+Use the Open Editor button
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/8373ea1a-5891-48a8-a37e-929ed5323288)
+
+You can select roads, move points, add points (double click on road), continue paths, or merge them (use ctrl+click to select multiple roads).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a066b50c-b5e4-4c10-a50a-da4466b426f2)
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/1b31e3bc-3ecf-45c0-8d76-de58a9a9b0d7)
+
+In the Inspector tool you can change road type.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/cada9f1c-f18d-41ba-8d6f-7800773c0974)
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/59e5b7b2-18dd-4e1f-a42d-5ddeadde496e)
+
+You can also add roads.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/4526815d-aa32-482c-b048-abe6efaa59bd)
+
+Note: Depending on Zoom level more or less objects shapes will appear. They cannot be edited yet.
+
 ### 3D Preview in asset browser
+
+Some objects does not feature a screen shot, use right click to get a 3D preview.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/54018ab8-87b7-4252-9e02-e54f708179db)
+
+Use right-click to rotate object, and mouse wheel to zoom in/out.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/3aa4e811-e92a-4f57-b0de-0376ac057187)
+
+The preview is really basic, color render can be very different from actual in-game appearance.
 
 ### Mass edit operation on objects of an Arma 3 map file
 
+A new "objects" section is available with a list of all used objects.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/cb4050d7-1d30-4d34-859c-6929eb954129)
+
+You can use "Replace", to replace an object by an other (Use Entrer to add a line).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/dab8d7d1-ed82-4d8e-8ee9-2385c77ed133)
+
+You can use "Reduce", to reduce the number of objects (Use Entrer to add a line).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/043755ba-3070-47ec-865d-9d39fbe4afe2)
+
 ### Import/Export elevation of an Arma 3 map file
 
+A new "Elevation" section is available to import or export elevation data.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/2aec3d61-fef5-4271-91c1-7e71101137f3)
 
 ## Beta 8 / Version 0.8
 
