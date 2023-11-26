@@ -9,7 +9,7 @@ Prévue pour le 28/11/2023
 ### Résumé
 
 - NOUVEAU : Éditeur de routes pour les fichiers de carte Arma 3
-- NOUVEAU : Aperçu 3D dans le navigateur d'actifs
+- NOUVEAU : Aperçu 3D dans le navigateur d'objets
 - NOUVEAU : Opération d'édition en masse sur les objets d'un fichier de carte Arma 3
 - NOUVEAU : Importer/Exporter le dénivelé d'un fichier de carte Arma 3
 - CORRIGÉ : L'ouverture d'un fichier de carte Arma 3 après un crash lié à la binarisation restaure désormais la configuration, permettant des modifications ultérieures.
@@ -17,11 +17,59 @@ Prévue pour le 28/11/2023
 
 ### Éditeur de routes pour les fichiers de carte Arma 3
 
-### Aperçu 3D dans le navigateur d'actifs
+La première fonctionnalité à intégrer l'éditeur de cartes est la modification des routes d'une carte Arma 3. L'éditeur deviendra à l'avenir un éditeur de cartes complet. Le processus d'édition ne se limitera pas aux cartes Arma 3, mais permettra également d'éditer les données interprétées par OSM.
+
+Utilisez le bouton Ouvrir l'éditeur
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/8373ea1a-5891-48a8-a37e-929ed5323288)
+
+Vous pouvez sélectionner des routes, déplacer des points, ajouter des points (double-cliquez sur la route), continuer des chemins ou les fusionner (utilisez ctrl+clic pour sélectionner plusieurs routes).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/a066b50c-b5e4-4c10-a50a-da4466b426f2)
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/1b31e3bc-3ecf-45c0-8d76-de58a9a9b0d7)
+
+Dans l'outil Inspecteur, vous pouvez modifier le type de route.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/cada9f1c-f18d-41ba-8d6f-7800773c0974)
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/59e5b7b2-18dd-4e1f-a42d-5ddeadde496e)
+
+Vous pouvez également ajouter des routes.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/4526815d-aa32-482c-b048-abe6efaa59bd)
+
+Remarque : En fonction du niveau de zoom, plus ou moins de formes d'objets apparaîtront. Ils ne peuvent pas encore être modifiés.
+
+### Aperçu 3D dans le navigateur d'objets
+
+Certains objets ne comportent pas de capture d'écran, utilisez le clic droit pour obtenir un aperçu 3D.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/54018ab8-87b7-4252-9e02-e54f708179db)
+
+Utilisez le clic droit pour faire pivoter l'objet et la molette de la souris pour effectuer un zoom avant/arrière.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/3aa4e811-e92a-4f57-b0de-0376ac057187)
+
+L'aperçu est vraiment basique, le rendu des couleurs peut être très différent de l'apparence réelle du jeu.
 
 ### Opération d'édition en masse sur les objets d'un fichier de carte Arma 3
 
+Une nouvelle section "Objets" est disponible avec une liste de tous les objets utilisés.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/cb4050d7-1d30-4d34-859c-6929eb954129)
+
+Vous pouvez utiliser "Remplacer", pour remplacer un objet par un autre (Utilisez Entrer pour ajouter une ligne).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/dab8d7d1-ed82-4d8e-8ee9-2385c77ed133)
+
+Vous pouvez utiliser "Réduire", pour réduire le nombre d'objets (Utilisez Entrer pour ajouter une ligne).
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/043755ba-3070-47ec-865d-9d39fbe4afe2)
+
 ### Importer/Exporter le dénivelé d'un fichier de carte Arma 3
+
+Une nouvelle section « Dénivelé » est disponible pour importer ou exporter des données d'élévation.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/2aec3d61-fef5-4271-91c1-7e71101137f3)
 
 ## Bêta 8 / Version 0.8
 
