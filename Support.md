@@ -7,3 +7,7 @@
 - [Open an issue on GitHub](https://github.com/jetelain/ArmaRealMap/issues)
 
 (English or French)
+
+# Documentation
+
+- [Documentation home page](https://github.com/jetelain/ArmaRealMap/wiki)
