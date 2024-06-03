@@ -2,9 +2,33 @@
 
 # Notes de version
 
+## Bêta 10 / Version 0.10
+
+Prévue pour le 05/06/2024
+
+### Résumé
+
+- NOUVEAU : Densité non uniforme pour le placement d'objets
+- NOUVEAU : Navigateur de textures de détails de sol
+- NOUVEAU : Option de correction des couleurs satellite
+- NOUVEAU : Liste des fichiers récents
+- NOUVEAU : Vue "Image aérienne" dans l'éditeur de carte et l'éditeur de composition
+- NOUVEAU : Modification des textures de sol d'une carte existante
+- NOUVEAU : Enregistrer une carte vers un nouvel emplacement (fichier wrp) : permet de changer le préfixe pbo/nom du monde
+- NOUVEAU : Pistes et voies d'aéroport (mise à plat et surface)
+- NOUVEAU : Surfaces goudronnées
+- NOUVEAU : Les "terrasses" (UK) sont détectées comme des bâtiments résidentiels
+- NOUVEAU : Opérations d'aléa au sein des compositions pour avoir des rendus moins uniformes (Pré-configuré sur les vignobles).
+- NOUVEAU : Vous pouvez modifier l'URL des sources de données pour utiliser des miroirs ou des sources personnalisées compatibles
+- CORRIGÉ : Les étables sont désormais correctement détectées comme bâtiments agricoles.
+- CORRIGÉ : Erreur empêchant la génération d'emplacements avec une couverture SRTM partielle
+- CORRIGÉ : Le dénivelé hors limite n'était parfois pas compatible avec le dénivelé à la limite de la carte, ce qui entraînait des écarts
+- AJUSTÉ : les erreurs causées par un fichier p3d corrompu indiquent désormais le nom du fichier
+
+
 ## Bêta 9 / Version 0.9
 
-Prévue pour le 28/11/2023
+Disponible depuis le 28/11/2023
 
 ### Résumé
 
