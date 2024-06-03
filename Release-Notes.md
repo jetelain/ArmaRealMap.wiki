@@ -2,9 +2,31 @@
 
 # Release Notes
 
+## Beta 10 / Version 0.10
+
+Planned on 2024-06-05
+
+### Summary
+- NEW : Non uniform density for object placement
+- NEW : Ground Detail Texture Browser
+- NEW : Satellite color correction option
+- NEW : Recent files list
+- NEW : "Aerial image" view in map editor and composition editor
+- NEW : Edit ground textures of an existing map
+- NEW : Save a map to a new location (wrp file) : allow to change pbo prefix/world name
+- NEW : Aeroways (flattening and surface)
+- NEW : Asphalt surface
+- NEW : Terrace are detected as Residential buildings
+- NEW : Randomization operations within composition to have less uniforms renders (Pre-configured on Vineyards).
+- NEW : You can change the data sources URI to use mirrors or custom compatible sources
+- FIXED: Cowshed are now correctly detected as Agricultural buildings.
+- FIXED: Error preventing generation of locations with partial SRTM coverage
+- FIXED: Out of bound elevation was sometime not compatible with border elevation leading to gaps
+- TWEAKED: Errors caused by corrupted p3d file now indicates the file name 
+
 ## Beta 9 / Version 0.9
 
-Planned on 2023-11-28
+Released on 2023-11-28
 
 ### Summary
 
