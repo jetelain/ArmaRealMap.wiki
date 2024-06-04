@@ -4,7 +4,7 @@
 
 ## Beta 10 / Version 0.10
 
-Planned on 2024-06-05
+Available since 2024-06-04
 
 ### Summary
 - NEW : Non uniform density for object placement
@@ -26,7 +26,7 @@ Planned on 2024-06-05
 
 ## Beta 9 / Version 0.9
 
-Released on 2023-11-28
+Available since 2023-11-28
 
 ### Summary
 
