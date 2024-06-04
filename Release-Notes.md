@@ -8,7 +8,7 @@ Available since 2024-06-04
 
 ### Summary
 - NEW : Non uniform density for object placement
-- NEW : Ground Detail Texture Browser
+- NEW : Ground Detail Texture Library
 - NEW : Satellite color correction option
 - NEW : Recent files list
 - NEW : "Aerial image" view in map editor and composition editor
@@ -23,6 +23,54 @@ Available since 2024-06-04
 - FIXED: Error preventing generation of locations with partial SRTM coverage
 - FIXED: Out of bound elevation was sometime not compatible with border elevation leading to gaps
 - TWEAKED: Errors caused by corrupted p3d file now indicates the file name 
+
+### Non uniform density
+
+Non uniform density allows to make large areas create less uniform.
+
+In the area settings, click on the pen after overall density parameters:
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c9f72a7e-e6a3-4275-8b1b-e43fb3297a0e)
+
+Then tune settings to have the wanted density pattern
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/5a099a56-bdd2-4953-8181-93f9490044d5)
+
+The underlying algorithm is powered by [FastNoiseLite](https://github.com/Auburn/FastNoiseLite).
+
+## Ground Detail Texture Library
+
+The new Ground Detail Texture Library allows you to access existing game-provided ground textures.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/63cc7f06-178c-4b87-b4d0-5c500df68210)
+
+It also allows you to import external ground textures.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/68f8a15c-09fd-4ee5-a4ab-6df9d95d5bb6)
+
+For custom ground textures, you can customize clutter. You have do drag-and-drop from object browser.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/f77b9e1b-3e9f-45c3-bd8b-e4607198521b)
+
+### Edit ground textures of an existing map
+
+You can mass replace ground textures of an existing map.
+
+Please note that import/export of texture mask image now uses colors codes from the Ground Detail Texture Library. It means that you can import an image with any texture of the library to add it to an existing map.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e1e3aa75-086b-4821-a60b-ad3fec1883f1)
+
+### Randomization operations within composition
+
+Randomization operations allows to create less uniform worlds.
+
+It can be added on any composition, click on "Edit" of the item.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/36c4e9a5-b361-4977-90ad-c492d93c54a4)
+
+In the "Objects position" tool window, select an item in the bottom list.
+
+Below the item a form will appear to allow you to set randomization. 
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c509c805-f985-414c-bb1e-2f3b9a25bfd4)
 
 ## Beta 9 / Version 0.9
 
