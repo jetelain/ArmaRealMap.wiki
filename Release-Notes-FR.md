@@ -25,6 +25,53 @@ Disponible depuis le 04/06/2024
 - CORRIGÉ : Le dénivelé hors limite n'était parfois pas compatible avec le dénivelé à la limite de la carte, ce qui entraînait des écarts
 - AJUSTÉ : les erreurs causées par un fichier p3d corrompu indiquent désormais le nom du fichier
 
+### Densité non uniforme
+
+Une densité non uniforme permet de rendre les grandes zones moins uniformes.
+
+Dans les paramètres de la zone, cliquez sur le stylo après les paramètres globaux de densité :
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c9f72a7e-e6a3-4275-8b1b-e43fb3297a0e)
+
+Ajustez ensuite les paramètres pour obtenir le modèle de densité souhaité.
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/5a099a56-bdd2-4953-8181-93f9490044d5)
+
+L'algorithme sous-jacent est alimenté par [FastNoiseLite](https://github.com/Auburn/FastNoiseLite).
+
+## Bibliothèque de textures de détail du sol
+
+La nouvelle bibliothèque de textures de détail du sol vous permet d'accéder aux textures de sol existantes fournies par le jeu.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/63cc7f06-178c-4b87-b4d0-5c500df68210)
+
+Elle vous permet également d'importer des textures de sol externes.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/68f8a15c-09fd-4ee5-a4ab-6df9d95d5bb6)
+
+Pour des textures de sol personnalisées, vous pouvez personnaliser les objets au sol. Vous devez effectuer un glisser-déposer depuis le navigateur d'objets.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/f77b9e1b-3e9f-45c3-bd8b-e4607198521b)
+
+### Modifier les textures de sol d'une carte existante
+
+Vous pouvez remplacer en masse les textures de sol d'une carte existante.
+
+Veuillez noter que l'importation/exportation de l'image du masque de texture utilise désormais les codes de couleurs de la bibliothèque de textures de détail du sol. Cela signifie que vous pouvez importer une image avec n'importe quelle texture de la bibliothèque pour l'ajouter à une carte existante.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/e1e3aa75-086b-4821-a60b-ad3fec1883f1)
+
+### Opérations de randomisation au sein de la composition
+
+Les opérations de randomisation permettent de créer des mondes moins uniformes.
+
+Il peut être ajouté sur n'importe quelle composition, cliquez sur "Modifier" au niveau de l'élément.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/36c4e9a5-b361-4977-90ad-c492d93c54a4)
+
+Dans la fenêtre outil "Position des objets", sélectionnez un élément dans la liste du bas.
+
+Sous l'élément, un formulaire apparaîtra pour vous permettre de définir la randomisation.
+
+![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c509c805-f985-414c-bb1e-2f3b9a25bfd4)
 
 ## Bêta 9 / Version 0.9
 
