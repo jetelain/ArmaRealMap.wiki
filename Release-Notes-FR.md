@@ -4,7 +4,7 @@
 
 ## Bêta 10 / Version 0.10
 
-Prévue pour le 05/06/2024
+Disponible depuis le 04/06/2024
 
 ### Résumé
 
