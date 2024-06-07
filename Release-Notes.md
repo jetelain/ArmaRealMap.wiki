@@ -74,8 +74,29 @@ Below the item a form will appear to allow you to set randomization.
 
 ### Updgrade maps generated with previous versions
 
-If you use edit ground texture of an existing maps, you need to update the existing config.cpp to include additionals includes 👍 
+If you use edit ground texture of an existing maps, you need to update the existing config.cpp to include additionals includes:
+- In the CfgWorlds entry 
+  - define `class DefaultClutter;`
+  - define `class clutter` and include `clutter.hpp`
+- at the end of the file include `surfaces.hpp`
 
+```cpp
+// ...
+class CfgWorlds
+{
+    class baseworld;
+    class worldname : baseworld
+    {
+        // ...
+        class DefaultClutter;
+        class clutter {
+            #include "clutter.hpp"
+        };
+        // ...
+    };
+};
+#include "surfaces.hpp"
+```
 
 ## Beta 9 / Version 0.9
 
