@@ -72,6 +72,11 @@ Below the item a form will appear to allow you to set randomization.
 
 ![image](https://github.com/jetelain/ArmaRealMap/assets/33651126/c509c805-f985-414c-bb1e-2f3b9a25bfd4)
 
+### Updgrade maps generated with previous versions
+
+If you use edit ground texture of an existing maps, you need to update the existing config.cpp to include additionals includes 👍 
+
+
 ## Beta 9 / Version 0.9
 
 Available since 2023-11-28
