@@ -1,3 +1,5 @@
+This feature will be available in Beta 11. It's already available in [Alpha 10.4 (v0.10.4)](https://github.com/jetelain/ArmaRealMap/releases/tag/v0.10.4)
+
 # 1. Use a custom image satellite provider
 
 To get a better satellite image you can opt for an other satellite image provider.
@@ -47,4 +49,34 @@ The XYZ Uri is `https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2020_3857/defau
 
 # 2. Adjust color settings
 
+Satellite image provider colors might not match colors form assets or game engine settings. Colors accuracy from a single provider varies from a region to an other.
 
+To help get correct colors out-of-the box, some settings are available in map generation in the "Satellite image options".
+
+You can adjust : 
+- Contrast: 0 gray, 1 unchanged, values above 1 are more and more contrasted
+- Brightness: 0 black, 1 unchanged, values above 1 are more and more bright
+- Saturation: 0 gray levels, 0 unchanged, values above 1 are more and more saturated
+
+For Arma 3, you can use color correction:
+- If enabled, colors in game will match real colors
+- If disabled, colors in game will appear brighter than real colors
+
+You can use the "Preview" button to check the settings against some reference images. Preview is only updated on button click.
+
+Baseline settings per provider:
+- Sentinel-2 cloudless by EOX (default)
+  - Contrast: 1
+  - Brightness: 1.1
+  - Saturation: 0.6
+  - Color correction: Disabled 
+
+![image](https://github.com/user-attachments/assets/23153bee-d813-44ba-89db-b31d44a25640)
+
+- maptiler.com
+  - Contrast: 1
+  - Brightness: 0.9
+  - Saturation: 1.2
+  - Color correction: Enabled
+
+![image](https://github.com/user-attachments/assets/cafe0944-1472-46aa-a267-9c214779f915)
