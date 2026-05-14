@@ -2,6 +2,48 @@
 
 # Notes de version
 
+## Bêta 11 / Version 0.11
+
+Soumis au Microsoft Store
+
+### ✨ Nouvelles Fonctionnalités & Améliorations
+
+**Éditeur de Carte & Studio**
+
+* **Gestion des objets :** Ajout de la possibilité de supprimer des objets et d'afficher leurs propriétés détaillées directement dans l'éditeur de carte.
+* **Navigation :** Ajout d'un champ de saisie de coordonnées dans l'éditeur de routes, vous permettant de sauter facilement à un emplacement spécifique.
+* **Project Drive :** Vous pouvez désormais configurer un emplacement personnalisé pour les données de votre *Project Drive*.
+* **Gestion des sources :** Ajout de nouvelles actions pour gérer et vider facilement le cache des sources de données.
+
+**Génération & Traitement des Données**
+
+* **Exportation de carte générique :** Ajout de la possibilité d'exporter des cartes de hauteur (*heightmaps*), des textures satellites et des formes géographiques interprétées vers n'importe quel moteur de jeu grâce à la nouvelle fonctionnalité de carte générique.
+* **Imagerie satellite :** Ajout d'un paramètre permettant de configurer et d'utiliser d'autres fournisseurs d'images satellites.
+* **Balises OSM :**
+* Les lignes de coupe (`man_made=cutline`) sont désormais reconnues et traitées.
+* Les routes de service (`highway=service`) sont désormais prises en compte, avec un seuil d'intégration configurable.
+
+
+
+**Spécificités Arma 3**
+
+* **Intégration Eden :** Ajout de la prise en charge de la mise à l'échelle des objets lors de l'exportation depuis l'éditeur Eden.
+* **Gestion des modèles :** Ajout du support pour les fichiers de substitution CDLC et introduction d'un nouveau paramètre pour configurer la façon dont les modèles "Land Contact" sont traités.
+* **Paramètres par défaut des assets :** La valeur par défaut de `affectedByWind` a été modifiée à `0` pour les nouveaux objets traités.
+
+### 🚀 Performance & Stabilité
+
+* **Génération parallèle :** Plusieurs opérations centrales de génération sont désormais parallélisées, ce qui réduit considérablement le temps de génération global. L'interface de progression a été adaptée pour refléter ces tâches simultanées.
+* **Optimisation de l'interface :** Amélioration significative des performances d'affichage du panneau de sortie pendant la génération.
+* **Mises à jour majeures :** Migration des points de terminaison des sources de données vers les nouveaux services pmad.net et mise à jour des dépendances principales (y compris .NET) pour résoudre les limites de mémoire d'ImageSharp et améliorer la stabilité générale de l'outil.
+
+### 🐛 Corrections de Bugs
+
+* **Terrain & Eau :** Correction d'un problème où la limite de l'océan et les îles n'étaient pas correctement détectées si la zone de génération n'incluait qu'une partie d'une île.
+* **Configuration des assets :** Correction d'un bug qui entraînait la corruption des fichiers de configuration des assets si plusieurs textures de sol étaient associées au même identifiant de couleur (*color id*).
+* **Traitement des modèles :** Ajout du support pour les fichiers `.p3d` v75, ce qui résout l'erreur "Unknown AnimType". De plus, la présence de textures ou de modèles vides ne fera plus échouer l'étape `UnpackModels`.
+* **Réseaux routiers :** Ajout d'une sécurité pour éviter les erreurs de génération lors du traitement de routes qui contiennent moins de deux points.
+
 ## Bêta 10 / Version 0.10
 
 Disponible depuis le 04/06/2024
