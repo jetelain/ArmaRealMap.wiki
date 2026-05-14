@@ -2,6 +2,48 @@
 
 # Release Notes
 
+## Beta 11 / Version 0.11
+
+Submitted to Microsoft Store
+
+### ✨ New Features & Enhancements
+
+**Map Editor & Studio**
+
+* **Object Management:** Added the ability to remove objects and view detailed object properties directly within the map editor.
+* **Navigation:** Added a coordinate input field to the road editor, allowing you to easily jump to specific locations.
+* **Project Drive:** You can now configure a custom location for your Project Drive data.
+* **Source Management:** Added new actions to easily manage and clear the data sources cache.
+
+**Generation & Data Processing**
+
+* **Generic Map Export:** Added the ability to export height maps, satellite textures, and interpreted shapes to any game engine using the new generic map feature.
+* **Satellite Imagery:** Added a setting to configure and use alternative satellite image providers.
+* **OSM Tags:**
+  * Cutlines (`man_made=cutline`) are now recognized and processed.
+  * Service roads (`highway=service`) are now recognized, with a configurable threshold.
+
+
+
+**Arma 3 Specifics**
+
+* **Eden Integration:** Added support for object scaling when exporting from Eden.
+* **Model Handling:** Added support for CDLC substitute files and introduced a new setting to configure how "Land Contact" models are processed.
+* **Asset Defaults:** Changed the default `affectedByWind` value to `0` for newly processed assets.
+
+### 🚀 Performance & Stability
+
+* **Parallel Generation:** Several core generation operations are now parallelized, significantly reducing overall generation time. The progress UI has been updated to reflect these concurrent tasks.
+* **UI Optimization:** Greatly improved the rendering performance of the output panel during generation.
+* **Core Upgrades:** Migrated data source endpoints to the new pmad.net services and upgraded core dependencies (including .NET) to resolve ImageSharp memory limits and improve general toolchain stability.
+
+### 🐛 Bug Fixes
+
+* **Terrain & Water:** Fixed an issue where ocean limits and islands were not correctly detected if the generation boundary only included a portion of an island.
+* **Asset Configuration:** Fixed a bug that caused asset configuration files to corrupt if multiple ground textures were mapped to the same color ID.
+* **Model Processing:** Added support for v75 `.p3d` files, which resolves the "Unknown AnimType" error. Additionally, empty textures or models will no longer cause the `UnpackModels` process to fail.
+* **Road Networks:** Added a safeguard to prevent generation errors when processing roads that contain fewer than two points.
+
 ## Beta 10 / Version 0.10
 
 Available since 2024-06-04
